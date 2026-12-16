@@ -1,5 +1,5 @@
 {
- "generated_at_kst": "2026-12-16 17:57:15",
+ "generated_at_kst": "2026-12-16 18:09:11",
  "kst_date": "2026-12-16",
  "prev_date": "2026-12-15",
  "window": [
@@ -9,10 +9,31 @@
  "source": "naverapihub.apigw.ntruss.com + opendart.fss.or.kr via GitHub Actions",
  "counts": {
   "articles": 280,
-  "filings": 59
+  "filings": 60
  },
  "naver": {
   "코스피 마감": [
+   {
+    "title": "[업앤다운]보험주 상승 우세…인카금융 4.33%↓",
+    "description": "46%↑ 1위·생보 3종목 모두 상승 12월 16일 정규장 마감 기준 보험 관련 전체 15종목 가운데 11개 종목이... 이날 코스피는 전 거래일보다 29.65포인트(0.59%) 오른 5039.69, 코스닥은 8.00포인트(1.08%) 하락한 732.52에...",
+    "url": "https://www.nspna.com/news/?mode=view&newsid=840959",
+    "publisher": "nspna.com",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "5천피 무너졌다가 또 간신히 회복…삼전닉스 반등",
+    "description": "[기자] 코스피는 전거래일(15일)보다 0.59% 오른 5039.69에 마감했습니다. 지수는 전장보다 2.53% 하락해 출발했는데요. 낙폭을 키우며 오전 한때 4862.12까지 내리기도 했지만 이후 상승 전환에 성공했습니다. 기관은...",
+    "url": "https://biz.sbs.co.kr/article_hub/20000353256?division=NAVER",
+    "publisher": "biz.sbs.co.kr",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "코스피, 장초반 우려 딛고 반등 성공하며 5000선 사수 마감",
+    "description": "반면 코스닥 지수는 8.00포인트(1.08%) 내린 732.52로 장을 마감했다. 이날 코스피는 전장 대비 126.73포인트(2.53%) 하락한 4883.31로 출발했으며, 한때 낙폭이 확대되면서 4862.12까지 밀리기도 했다. 시장에서는 미국발...",
+    "url": "https://www.todaykorea.co.kr/news/articleView.html?idxno=410481",
+    "publisher": "todaykorea.co.kr",
+    "pub_date": "2026-12-16"
+   },
    {
     "title": "[단독] 하루 1200번 울리는 증시 경보…금융위, 거래소에 VI 개선책 요구",
     "description": "이날도 코스피가 장중 4862.12까지 밀렸다가 5039.69로 상승 마감하는 급등락 장세가 이어지면서 정규장에서만 VI가 472회 발동했다. VI는 개별 종목의 주가가 급격하게 변동할 경우 2분간 단일가 매매로 전환해...",
@@ -91,13 +112,6 @@
     "pub_date": "2026-12-16"
    },
    {
-    "title": "코스피, 장중 4862까지 밀렸다가 5039 마감…반도체주가 반등 견인",
-    "description": "16일 한국거래소에 따르면 코스피는 전 거래일보다 29.65포인트(0.59%) 오른 5039.69에 마감했다. 지수는 전장 대비 126.73포인트(2.53%) 내린 4883.31에 출발해 한때 4862.12까지 떨어졌다. 이후 낙폭을 줄인 지수는 오전...",
-    "url": "https://www.goodkyung.com/news/articleView.html?idxno=294560",
-    "publisher": "goodkyung.com",
-    "pub_date": "2026-12-16"
-   },
-   {
     "title": "[오늘의 주목주] 'AI 투자 우려' 네이버 주가 5%대 내려, 코스피 '기관 ...",
     "description": "16일 오후 3시30분 정규거래 마감 기준 코스피 시가총액 상위 30개 종목 가운데 네이버 주가가 가장 크게 움직였다. 네이버 주식은 전날보다 5.26%(8200원) 내린 14만7700원에 정규거래를 마쳤다. 네이버 주가는 전날 2.32...",
     "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454645",
@@ -105,10 +119,10 @@
     "pub_date": "2026-12-16"
    },
    {
-    "title": "원/달러 환율 1,350원…장중 한 달여 만에 최고",
-    "description": "코스피는 이날 5,039.69로 0.59% 상승 마감했지만, 외국인은 유가증권시장에서 9천413억원 순매도를 기록했다. 주요 6개국 통화와 비교한 달러 가치를 보여주는 달러 인덱스는 106.047로 전 거래일 대비 0.2231...",
-    "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=408078",
-    "publisher": "fntoday.co.kr",
+    "title": "코스피, 장중 4862까지 밀렸다가 5039 마감…반도체주가 반등 견인",
+    "description": "16일 한국거래소에 따르면 코스피는 전 거래일보다 29.65포인트(0.59%) 오른 5039.69에 마감했다. 지수는 전장 대비 126.73포인트(2.53%) 내린 4883.31에 출발해 한때 4862.12까지 떨어졌다. 이후 낙폭을 줄인 지수는 오전...",
+    "url": "https://www.goodkyung.com/news/articleView.html?idxno=294560",
+    "publisher": "goodkyung.com",
     "pub_date": "2026-12-16"
    },
    {
@@ -116,6 +130,13 @@
     "description": "이날 코스피는 전 거래일보다 0.59% 오른 5039.69에 마감했지만 외국인은 9413억원어치를 순매도했다. 미국의 물가 상승 압력이 지속되면서 연방준비제도(Fed·연준)의 추가 긴축 가능성에 대한 경계감도 이어졌다....",
     "url": "https://www.edaily.co.kr/News/Read?newsId=04395206645679176&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
     "publisher": "edaily.co.kr",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "원/달러 환율 1,350원…장중 한 달여 만에 최고",
+    "description": "코스피는 이날 5,039.69로 0.59% 상승 마감했지만, 외국인은 유가증권시장에서 9천413억원 순매도를 기록했다. 주요 6개국 통화와 비교한 달러 가치를 보여주는 달러 인덱스는 106.047로 전 거래일 대비 0.2231...",
+    "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=408078",
+    "publisher": "fntoday.co.kr",
     "pub_date": "2026-12-16"
    },
    {
@@ -131,30 +152,30 @@
     "url": "https://www.betanews.net/article/view/beta202612160157",
     "publisher": "betanews.net",
     "pub_date": "2026-12-16"
-   },
-   {
-    "title": "기술주, 고점 대비 24% '뚝'…美 펀드매니저 주식 비중 늘고 현금은 3.5%...",
-    "description": "반도체주가 반등한 16일에는 코스피가 0.59% 오른 5039.69에 마감했고 코스닥은 1.08% 내렸다. 이날 레인보우로보틱스는 8.05% 내린 56만원에 거래를 마쳤고, 안랩은 10.91% 하락했다. 실적은 주가를 따라가지 못하고...",
-    "url": "http://www.joseilbo.com/news/news_read.php?uid=581976&class=53&grp=",
-    "publisher": "joseilbo.com",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "[마감] 연말 배당 앞둔 은행주…고금리·신용위험에도 매력 유효할까",
-    "description": "| 서울=한스경제 이지홍 기자 | 코스피지수가 16일 반등에 성공해 5000대를 지킨 가운데 은행주가 연말... 한편 코스닥지수는 전 거래일보다 8.00포인트(1.08%) 내린 732.52에 장을 마감했다. 코스닥시장에서 외국인과...",
-    "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=895062",
-    "publisher": "hansbiz.co.kr",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "코스피, 장 초반 4900선 붕괴 딛고 저가매수세에 5000선 지켜",
-    "description": "16일 코스피는 장초반 크게 밀렸으나, 저가매수세에 힘입어 0.59% 올랐다 (사진=연합뉴스) 코스피가... 이에 따라 제주항공은 1.62% 오른 1만660원에 거래를 마쳤고, 대한항공도 0.33% 상승한 3만600원에 마감했다. 반면...",
-    "url": "https://www.delighti.co.kr/news/articleView.html?idxno=126924",
-    "publisher": "delighti.co.kr",
-    "pub_date": "2026-12-16"
    }
   ],
   "원달러 환율": [
+   {
+    "title": "5천피 무너졌다가 또 간신히 회복…삼전닉스 반등",
+    "description": "[기자] 어제(15일) 22원 급등했던 달러-원 환율은 이틀 연속 상승세를 이어갔습니다. 환율은 5원 60전 오른 1350원에 주간거래를 마쳤는데요. 환율이 1350원대에서 주간거래를 마친 건 지난달 6일이 이후 한 달여...",
+    "url": "https://biz.sbs.co.kr/article_hub/20000353256?division=NAVER",
+    "publisher": "biz.sbs.co.kr",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "수출업체 弗 매도 줄자 이틀 새 30원 오른 환율",
+    "description": "원·달러 환율이 이틀 새 달러당 30원 가까이 상승했다. 연말을 앞두고 수출업체의 달러 매도(네고) 물량이 주춤한 가운데 달러화는 강세를 띠고, 국내 증시에서 외국인 투자자 매도세는 커지면서다. 16일 오후 3시30분...",
+    "url": "https://www.hankyung.com/article/2026121646031",
+    "publisher": "hankyung.com",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "[매일 금리·환율 브리핑] 12월 16일, 원/달러 환율 5.6원 상승",
+    "description": "데일리팝 매일 금리·환율 브리핑 (12월 16일 15:30 기준, 자료=한국은행 ECOS) 12월 16일 15:30 기준 원/달러 환율이 전일 대비 5.6원 상승한 1350.00원을 기록했다. 시장금리 (12월 16일 15:30 기준)...",
+    "url": "http://www.dailypop.kr/news/articleView.html?idxno=105925",
+    "publisher": "dailypop.kr",
+    "pub_date": "2026-12-16"
+   },
    {
     "title": "원·달러 환율 1,350원…한 달여 만에 최고",
     "description": "원·달러 환율이 1,350원대로 오르면서 한 달여 만에 최고치를 기록했습니다. 16일 서울 외환시장에서 미국 달러화 대비 원화 환율의 주간 거래 종가는 전 거래일 대비 5.6원 오른 1,350.0원입니다. 이날 1,339.9원에...",
@@ -212,17 +233,17 @@
     "pub_date": "2026-12-16"
    },
    {
-    "title": "원/달러 환율 1,350원…장중 한 달여 만에 최고",
-    "description": "원/달러 환율은 16일 서울 외환시장에서 오후 3시 30분 기준 1,350.0원으로, 전 거래일보다 5.6원 상승했다. 이는 11월 6일(1,363.0원) 이후 가장 높은 기준가다. 환율은 1,339.9원에서 출발한 뒤 오전에 상승 흐름을...",
-    "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=408078",
-    "publisher": "fntoday.co.kr",
-    "pub_date": "2026-12-16"
-   },
-   {
     "title": "원·달러 환율 장중 1350원 돌파…17거래일 만",
     "description": "원·달러 환율이 외국인 투자자의 국내 주식 매도세와 미국의 추가 긴축 경계감에 이틀 연속 상승하며 1350원에 올라섰다. 서울 중구 을지로 하나은행 본점 위변조대응센터에서 직원이 정리 중인 달러화 모습.(사진...",
     "url": "https://www.edaily.co.kr/News/Read?newsId=04395206645679176&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
     "publisher": "edaily.co.kr",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "원/달러 환율 1,350원…장중 한 달여 만에 최고",
+    "description": "원/달러 환율은 16일 서울 외환시장에서 오후 3시 30분 기준 1,350.0원으로, 전 거래일보다 5.6원 상승했다. 이는 11월 6일(1,363.0원) 이후 가장 높은 기준가다. 환율은 1,339.9원에서 출발한 뒤 오전에 상승 흐름을...",
+    "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=408078",
+    "publisher": "fntoday.co.kr",
     "pub_date": "2026-12-16"
    },
    {
@@ -273,30 +294,114 @@
     "url": "http://www.yonhapnewstv.co.kr/news/MYH20261216165609CHP",
     "publisher": "yonhapnewstv.co.kr",
     "pub_date": "2026-12-16"
-   },
-   {
-    "title": "미래에셋자산운용, ‘2027년 투자전략 세미나’ 개최",
-    "description": "달러-원 환율은 1,300원대 초반까지 점진적으로 하락할 것으로 내다봤다. 박연주 Global CIO는 2027년 자산배분 전략으로 AI 산업 확대 속 핵심 기업 선별, 금리 하락에 대비한 채권 비중 확대, 금과 달러 등 안전자산...",
-    "url": "https://www.todayeconomic.com/news/article.html?no=33302",
-    "publisher": "todayeconomic.com",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "[마켓펄스] '롤러코스피' 장세 끝에 5000선 사수...삼전닉스 반등",
-    "description": "특징주로는 스페코가 거래소의 시가총액 미달 관리종목에 포함되면서 전 거래일보다 23.39% 급락했다. 한편 서울 외환시장에서 달러·원 환율은 전 거래일보다 5.6원 오른 1350.0원에 장을 마쳤다.",
-    "url": "https://www.ntoday.co.kr/news/articleView.html?idxno=131727",
-    "publisher": "ntoday.co.kr",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "코스피, 4860선 추락 뒤 반전···5000선 지켜",
-    "description": "98%)와 삼천당제약(5.04%), 주성엔지니어링(2.68%), 로보티즈(1.40%) 등은 상승 마감했다. 한편 서울외환시장에서 원·달러 환율은 전 거래일 주간 종가보다 5.6원 오른 1350.0원에 거래를 마쳤다.",
-    "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2505214",
-    "publisher": "enewstoday.co.kr",
-    "pub_date": "2026-12-16"
    }
   ],
   "한국은행": [
+   {
+    "title": "올리브영, 국책은행과 손잡고 K뷰티 해외 진출 지원…상생금융 글로벌로...",
+    "description": "올리브영은 지난 15일 한국수출입은행과 'K-컬처 상생기반 구축 및 수출경쟁력 강화를 위한 상생협약'을 체결했다고 16일 밝혔다. 이번 협약은 해외 진출을 추진하는 중소·중견기업의 금융 부담을 낮추고 수출 경쟁력을...",
+    "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065603994357027",
+    "publisher": "megaeconomy.co.kr",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "[뱅크 NOW] 신한금융·신한은행·하나금융·우리은행",
+    "description": "■ 신한은행, 고객추천지수 은행부문 13년 연속 1위 신한은행은 한국능률협회컨설팅(KMAC)이 주관하는 '2026 고객이 가장 추천하는 기업(KNPS)' 조사에서 13년 연속 은행부문 1위에 선정됐다고 16일 밝혔다. KNPS는 산업별 상품...",
+    "url": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196420",
+    "publisher": "wikileaks-kr.org",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "\"한은 지방이전, 심장 떼내는 일\", 신현송 반기…노조는 소송 예고",
+    "description": "한국은행의 지방 이전 여부를 놓고 정부와 중앙은행 간 갈등이 정면충돌 양상으로 치닫고 있다. 정부가 사전 협의 없이 다음주 한은의 지방 이전 방안을 공식 발표할 것으로 알려지면서다. 신현송 한은 총재는 “(한은의...",
+    "url": "https://www.hankyung.com/article/2026121646221",
+    "publisher": "hankyung.com",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "수은·CJ올리브영 손잡고 K-뷰티 중소·중견기업 금융 지원",
+    "description": "장원 CJ올립영 경영지원담당(오른쪽)과 신유근 한국수출입은행부문장. ⓒCJ올리브영 CJ올리브영이 한국수출입은행과 손잡고 해외 진출을 추진하는 중소·중견기업 브랜드에 대한 금융 지원에 나선다. 16일 올리브영에...",
+    "url": "https://sports.hankooki.com/news/articleView.html?idxno=6945446",
+    "publisher": "sports.hankooki.com",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "3Q 기업 실적 온도차 뚜렷…대기업 웃고 중소기업 성장세 둔화",
+    "description": "한국은행이 16일 발표한 '2026년 3분기 기업경영분석'에 따르면 외감기업의 3분기 매출액증가율은 30.5%로 전분기 26.7%보다 3.8%포인트 상승했다. 매출액증가율은 전년 동기 대비 기준으로, 기업들의 매출 증가세가...",
+    "url": "http://www.newsroad.co.kr/news/articleView.html?idxno=69679",
+    "publisher": "newsroad.co.kr",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "[중앙로365] 고금리 시대의 주거 안정",
+    "description": "한국은행은 올해 기준금리를 세 차례 올려 연 3.25%로 조정했다. 물가상승률이 상당 기간 목표 수준을 웃돌 것으로 예상되고, 금융안정 측면의 위험도 남아 있다는 판단에서다. 저금리 복귀만을 기다리기보다 주거비용을...",
+    "url": "https://www.busan.com/view/busan/view.php?code=2026121617521746390",
+    "publisher": "busan.com",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "박홍근 \"지금이 韓 전환 골든타임… 연구계 냉철한 진단 필요\"",
+    "description": "대외경제정책연구원과 한국개발연구원, 한국은행 경제연구원, 한국조세재정연구원, 현대경제연구원 등과 함께 경제·사회 전망과 대내외 여건을 진단하고, 분야별 핵심 정책 이슈를 논의하는 자리였다. 박 장관은 \"단기...",
+    "url": "http://www.joseilbo.com/news/news_read.php?uid=581980&class=1&grp=",
+    "publisher": "joseilbo.com",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "[매일 금리·환율 브리핑] 12월 16일, 원/달러 환율 5.6원 상승",
+    "description": "데일리팝 매일 금리·환율 브리핑 (12월 16일 15:30 기준, 자료=한국은행 ECOS) 12월 16일 15:30 기준 원/달러 환율이 전일 대비 5.6원 상승한 1350.00원을 기록했다. 시장금리 (12월 16일 15:30 기준)...",
+    "url": "http://www.dailypop.kr/news/articleView.html?idxno=105925",
+    "publisher": "dailypop.kr",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "예대차 축소 압력…은행권 4분기 이자이익 '경고등'",
+    "description": "우리은행(1.51%→1.43%)과 NH농협은행(1.74%→1.66%)은 0.08%포인트씩 떨어지며 하락폭이 컸다.한국은행이 지난 7·8·11월 연속 기준금리를 인상하고 시장금리가 뛰었던 점을 감안하면 이례적인 흐름이다. 보통 금리...",
+    "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261216010006771",
+    "publisher": "asiatoday.co.kr",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "신한은행, 고객 추천도 13년 연속 1위…금융권 최초 10년 연속 5관왕",
+    "description": "신한은행은 16일 한국능률협회컨설팅(KMAC)이 주관하는 '2026 고객이 가장 추천하는 기업(KNPS)' 조사에서 은행부문 13년 연속 1위에 선정됐다고 밝혔다. KNPS는 산업별 상품과 서비스를 이용한 고객이 해당 기업의 상품이나...",
+    "url": "https://www.factin.co.kr/news/articleView.html?idxno=7565",
+    "publisher": "factin.co.kr",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "보성군, 농협은행·농어촌공사 장학금 기탁",
+    "description": "보성군은 지난 15일 NH농협은행 보성군지부와 한국농어촌공사 보성지사가 지역 인재 육성을 위해 (재)보성군장학재단에 장학금 총 900만 원을 기탁했다고 16일 밝혔다. 이번 기탁에는 NH농협은행 보성군지부가 500만 원...",
+    "url": "http://www.jndn.com/article.php?aid=1797411365445099107",
+    "publisher": "jndn.com",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "저금리 때 빚내서 산 집, 고금리 청구서 날아온다",
+    "description": "2021년 12월 연 1.00%였던 한국은행 기준금리는 현재 연 3.25%로 5년 새 2.25%포인트(p) 높아졌다. ◇ 고정금리 끝나는데 변동금리 더 올라 변동금리 전환을 앞둔 차주들에게는 최근 은행권의 자금조달 비용 상승도...",
+    "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2505201",
+    "publisher": "enewstoday.co.kr",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "[속보]신현송, 한은 지방 이전 반대 표명",
+    "description": "신현송 한국은행 총재가 한은의 지방 이전 가능성에 대해 중앙은행의 독립성과 대외신인도 훼손을 우려하며 반대 입장을 명확히 했다. 신 총재는 이날 오후 긴급 간부회의를 열어 지방 이전 관련 사안을 논의한 뒤 한은...",
+    "url": "https://magazine.hankyung.com/business/article/202612164706b",
+    "publisher": "magazine.hankyung.com",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "[연합뉴스 이 시각 헤드라인] - 18:00",
+    "description": "전문보기: https://www.yna.co.kr/view/AKR20261216139551008 ■ 한은 총재, 지방 이전 움직임에 반발…\"대외신인도에 부정적\" 신현송 한국은행 총재는 16일 정부의 한은 지방 이전 움직임에 대해 중앙은행 제도에 대한...",
+    "url": "https://www.yna.co.kr/view/AKR20261216163600011?input=1195m",
+    "publisher": "yna.co.kr",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "4대 금융 '순익 20조' 눈앞… 연말 조달비용·충당금 부담 변수",
+    "description": "한국은행이 지난 11월 기준금리를 3.00%에서 3.25%로 인상한 이후 은행들이 예·적금 금리를 잇달아 올리면서 조달비용이 증가하고 있기 때문이다. 수신금리 상승에 따른 순이자마진(NIM) 하락 가능성이 제기되는 가운데...",
+    "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261217010006915",
+    "publisher": "asiatoday.co.kr",
+    "pub_date": "2026-12-16"
+   },
    {
     "title": "3분기 기업 매출 증가율·영업이익률 나란히 역대 최고, 한국은행 \"4분기...",
     "description": "16일 한국은행이 발표한 '2026년 3분기 기업경영분석 결과'에 따르면 3분기 외부감사 대상 기업의 매출은 지난해 같은 기간보다 30.5% 늘었다. 2분기 증가율 26.7%보다 3.8%포인트 높아졌다. 사진은 서울 중구 한국은행....",
@@ -326,115 +431,10 @@
     "pub_date": "2026-12-16"
    },
    {
-    "title": "신현송, 세종 이전설에 반발 “한은, 행정기관이 아니다”",
-    "description": "신현송 한국은행 총재가 16일 한은의 세종시 이전에 대해 공식 반대 입장을 내놨다. 신 총재는 이날 “정부가 다음 주 한은을 포함한 공공기관의 지방 이전 계획을 발표한다”는 이전설이 확산하자 ‘직원 여러분께 드리는...",
-    "url": "https://www.sedaily.com/article/20127580?ref=naver",
-    "publisher": "sedaily.com",
-    "pub_date": "2026-12-16"
-   },
-   {
     "title": "美채권 매수 주춤한 개미, 국내채권은 이달 3조 베팅",
     "description": "한국은행이 지난달 기준금리를 연 3.25%로 올린 가운데 내년에는 연 3.50~3.75% 수준에서 긴축이 마무리될 것이라는 전망이 나온다. 지금 채권을 사두면 높은 수준의 수익률을 확보하는 동시에 향후 시장금리 하락에...",
     "url": "https://www.sedaily.com/article/20127578?ref=naver",
     "publisher": "sedaily.com",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "부산항, 개항 150년 만에 컨테이너 2500만TEU 돌파",
-    "description": "한국은행 부산본부가 해수부 자료를 바탕으로 집계한 부산항 환적 물동량은 전년 동월 대비 7월 19.2%, 8월 23.9%, 9월 17.8% 늘었는데, 해수부는 태풍으로 중국 항만이 혼잡해지면서 선사들이 부산항과 광양항을 대체...",
-    "url": "https://news.tf.co.kr/read/national/2402014.htm",
-    "publisher": "news.tf.co.kr",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "한국지엠 미래대응 2028 위원회 출범 “노동자·지역사회 배제한 2018년 ...",
-    "description": "한국지엠과 산업은행의 10년 협약 만료를 앞두고 노동자와 지역사회가 참여하는 대응 논의기구가 출범했다. 2018년 경영정상화 협상에서 배제됐던 노동자와 지역사회의 목소리를 반영하고, 한국지엠의 국내 생산 기반과...",
-    "url": "https://vop.co.kr/A00001698103.html",
-    "publisher": "vop.co.kr",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "'실탄은 다시 채우지 뭐'…빚투 개미들 자신만만한 이유",
-    "description": "지난달 한국은행의 기준금리 인상 등을 반영해 대출 금리가 더 올랐음을 고려하면 지금은 연 7% 이상의 금리를 부담하는 사람이 더 늘어난 것으로 추정된다. 금융권에선 정부 규제 강화가 예상과 달리 마이너스통장...",
-    "url": "https://www.hankyung.com/article/2026121646511",
-    "publisher": "hankyung.com",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "'대출 옥죄기'에 고삐 풀린 마이너스 통장",
-    "description": "지난달 한국은행의 기준금리 인상 등을 반영해 대출 금리가 더 올랐음을 고려하면 지금은 연 7% 이상의 금리를 부담하는 사람이 더 늘어난 것으로 추정된다. 금융권에선 정부 규제 강화가 예상과 달리 마이너스통장...",
-    "url": "https://www.hankyung.com/article/2026121645471",
-    "publisher": "hankyung.com",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "신한은행, 고객 추천 은행권 1위 13년…10년 연속 만족도 5관왕도",
-    "description": "신한은행은 올해 한국서비스품질지수(KS-SQI), 한국산업의 서비스품질지수(KSQI), 한국산업의 고객만족도(KCSI), 국가고객만족도(NCSI) 등 주요 평가에서도 은행부문 1위를 기록했다. 이에 따라 금융권 최초로 10년 연속 주요...",
-    "url": "https://www.dongponews.net/news/articleView.html?idxno=62332",
-    "publisher": "dongponews.net",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "“코로나 여섯 번 걸려가며 전 세계 5000개 골프장과 제휴…‘나만의 골...",
-    "description": "투자 심사가 특히 엄격한 것으로 알려진 KDB산업은행과 한국투자파트너스로부터도 투자를 받았다. 기관 투자 누적액만 400억 원에 이른다. 선도적으로 부킹 시스템은 구축했지만 더 중요한 것은 콘텐츠였다....",
-    "url": "https://www.sedaily.com/article/20127574?ref=naver",
-    "publisher": "sedaily.com",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "지역 금융산업 경쟁력 강화·일자리 창출 '관건' [‘기업 도시’가 강하...",
-    "description": "부산국제금융진흥원과 한국은행 부산본부는 올해 7월 부울경 지역 금융권 취업준비생을 대상으로 ‘부산금융중심지 오픈캠퍼스’를 운영했다. 교육에는 한국거래소와 한국예탁결제원, 한국자산관리공사...",
-    "url": "https://www.busan.com/view/busan/view.php?code=2026121617481124858",
-    "publisher": "busan.com",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "\"늦더라도 산타는 온다…기름값 내리면 썰매도 속도 낸다\"",
-    "description": "정부와 한국은행이 반도체 호황의 낙수효과(다른 산업과 가계로 혜택이 퍼지는 현상)를 지나치게 낙관하고 있다는 지적이다. 내수 부진이 길어져 기업 이익이 줄면 지금 주가도 비싸질 수 있다. 국내 증시에서 반도체...",
-    "url": "https://www.kpinews.kr/newsView/1065601232711746",
-    "publisher": "kpinews.kr",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "금리 상승에 부담 커진 증권사, IMA 출시 숨고르기",
-    "description": "한국은행의 기준금리가 연 3.25%까지 오르면서 은행권 정기예금 금리도 연 4% 안팎 수준에 형성돼 있다. IMA가 이들 상품과 차별화된 수익률을 내려면 인수금융이나 기업대출, 메자닌(주식과 채권의 중간 성격을 지닌...",
-    "url": "https://www.sedaily.com/article/20127570?ref=naver",
-    "publisher": "sedaily.com",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "\"경제 심장 떼어내는 격\"…한은 지방 이전에 반기 든 신현송",
-    "description": "신현송 한국은행 총재가 26일 서울 중구 한국은행에서 열린 금융통화위원회 통화정책방향 기자간담회에서 발언하고 있다. ⓒ연합뉴스  한국은행이 본점 지방 이전 논의에 반대 입장을 밝혔다. 정부 주도로 이전을 추진할...",
-    "url": "https://sports.hankooki.com/news/articleView.html?idxno=6945445",
-    "publisher": "sports.hankooki.com",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "충북 근로소득 24% 역외 유출.. 순유출 3조 8천억원",
-    "description": "한국은행 충북본부가 분석 결과, 지난 2024년 충북에서 다른 시·도로 유출된 근로소득은 7조 6천억 원으로 집계됐습니다. 지역별로는 수도권이 3조 9천300억 원으로 절반을 넘었고, 대전 1조 4천700억 원, 세종 1조...",
-    "url": "http://news.mbccb.co.kr/home/sub.php?menukey=61&mod=view&RECEIVE_DATE=20261216&SEQUENCE=0118",
-    "publisher": "news.mbccb.co.kr",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "금감원 노조, 직접 교섭 촉구 1인 시위…한은·예보도 연대",
-    "description": "한국은행과 예금보험공사 노조위원장도 현장을 찾아 금융감독의 독립성과 금융안정 유관기관 간 연대 필요성에 목소리를 높였다. 금감원 노조는 16일 오후 2시 서울 종로구 정부서울청사 앞에서 금융위의 단체교섭 참여를...",
-    "url": "https://www.dailian.co.kr/news/view/1728263/?sc=Naver",
-    "publisher": "dailian.co.kr",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "한은 총재, 지방 이전 반발…\"대외신인도에 부정적\"",
-    "description": "▲신현송 한국은행 총재.(사진출처=연합뉴스) 신현송 한국은행 총재가 정부의 한은 본점 지방 이전 움직임에 대해 중앙은행의 독립성과 대외신인도 훼손을 우려하며 반대 입장을 밝혔다. 신현송 총재는 이날 긴급...",
-    "url": "https://www.goodnews1.com/news/articleView.html?idxno=467569",
-    "publisher": "goodnews1.com",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "NH농협은행, 한국재정정보원 한국소아암재단에 후원금 전달",
-    "description": "사진=NH농협은행  NH농협은행과 한국재정정보원이 연말을 맞아 소아암 환아 지원을 위한 나눔 활동을 진행했다. NH농협은행은 지난 15일 한국재정정보원과 서울 마포구 한국소아암재단을 방문해 후원금을 전달했다고 16일...",
-    "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=330299",
-    "publisher": "pointdaily.co.kr",
     "pub_date": "2026-12-16"
    }
   ],
@@ -582,17 +582,108 @@
   ],
   "반도체 수출": [
    {
+    "title": "기대했던 무역 휴전 연장 발표 없어… 사실상 ‘빈손 회담’ [G20 정상회...",
+    "description": "다만 만찬 테이블에서 한반도 정세가 논의되고 미국의 대중 반도체 수출 문제가 거론되면서, 향후 북·미 대화 재개 여부와 기술 통제 향방에 관심이 모인다. 백악관과 AP통신 등에 따르면 트럼프 대통령과 시 주석은 이날...",
+    "url": "https://www.segye.com/newsView/20261216516359?OutUrl=naver",
+    "publisher": "segye.com",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "부산테크노파크, 지역기업 64개사 성장 지원…우수기업 6곳 표창",
+    "description": "부산지역 중소기업들이 기술개발과 제품 고도화를 바탕으로 매출·수출 확대와 신규 시장 개척 등 성장... 향후 반도체 설비 관련 공사 등으로 사업영역을 확대할 계획이다. 이날 행사에서는 우수기업 표창과 성과사례...",
+    "url": "http://www.inews24.com/view/2038207",
+    "publisher": "inews24.com",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "수출업체 弗 매도 줄자 이틀 새 30원 오른 환율",
+    "description": "위 연구원은 “법인세와 성과급, 주주환원 규모 등을 감안하면 내년까지 반도체 수출업체들이 국내로 들여와 원화로 환전할 달러가 많다”며 “최근 환율 흐름은 일시적 상승세일 가능성이 높다”고 관측했다.",
+    "url": "https://www.hankyung.com/article/2026121646031",
+    "publisher": "hankyung.com",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "시진핑 주석, G20 만찬 참석…“중미 건설적 전략 안정 관계 유지해야”",
+    "description": "타이완 지역 지도자의 생각과 행동을 지지하지 않는다고 말했다. 트럼프 대통령은 미국이 중국에 더 많은 반도체 칩을 수출하고자 한다고 밝혔다. 양측은 반도체 분야에서 협력하고 상호 이익과 윈윈을 실현하는 데 동의했다.",
+    "url": "http://kr.people.com.cn/n3/2026/1216/c203278-20530235.html",
+    "publisher": "kr.people.com.cn",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "트럼프 “中에 더 많은 반도체 수출 의향”",
+    "description": "미국 의회가 ‘젠슨 황 스캔들’ 이후 대중 반도체 수출규제를 대폭 조이고 있는 가운데 도널드 트럼프 미국 대통령이 시진핑 중국 국가주석과의 정상회담에서 대중 반도체 수출을 늘릴 용의가 있다고 밝혔다. 16일 중국...",
+    "url": "https://www.sedaily.com/article/20127594?ref=naver",
+    "publisher": "sedaily.com",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "부산TP, 성장사다리 우수기업 6개 社 표창…기술개발·사업화 성과 공유",
+    "description": "창업네트워크를 활용한 초기기업 발굴과 수출코디네이터 지원을 추진했으며, 오프쇼어코리아와... 반도체 설비 관련 공사 등으로 사업영역 확대를 추진하고 있다. 이날 행사에서는 우수기업 표창과 기업별 지원사업...",
+    "url": "https://www.gukjenews.com/news/articleView.html?idxno=3784230",
+    "publisher": "gukjenews.com",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "트럼프는 \"연장할 것\"이라는데…'무역 휴전'에 말 아끼는 中",
+    "description": "9월엔 '관세 인하·휴전 연장' 명시…이번엔 '반도체 협력'만 중국은 이날 공개한 트럼프 대통령과 시진핑... 영국 파이낸셜타임스(FT)에 따르면 중국은 장기 연장을 요구했지만 미국은 중국이 희토류 수출 제한을 풀겠다는...",
+    "url": "https://www.news1.kr/world/northeast-asia/6389353",
+    "publisher": "news1.kr",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "\"中에 더 수출 용의\"…트럼프, 반도체 통제 완화하나",
+    "description": "도널드 트럼프 미국 대통령이 시진핑 중국 국가주석과의 정상회담에서 대(對)중국 반도체 수출을 확대할 의향을 밝혔다고 중국 정부가 15일(현지시간) 발표했다. 반중 성향의 라이칭더 대만 총통을 지지하지 않는다는...",
+    "url": "https://www.hankyung.com/article/2026121646671",
+    "publisher": "hankyung.com",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "中 목소리만 들리는 美中 정상회담... 트럼프, 반도체 수출통제 대신 확...",
+    "description": "◆美 “반도체 더 수출 용의” 특히 눈길을 끈 것은 반도체 수출에 관한 트럼프 대통령의 입장이다. 중국 측은 트럼프 대통령은 이 자리에서 “미국은 중국에 더 많은 수출할 용의가 있다”고 말했으며, 두 정상이...",
+    "url": "https://www.hankyung.com/article/202612164701i",
+    "publisher": "hankyung.com",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "장철민 의원 6년 연속 국감 우수의원 선정…지역 현안·산업정책 성과",
+    "description": "무역업계가 납부한 무역특계자금으로 형성된 협회 자산의 공적 성격을 감안할 때 수출기업 지원과 지역경제... 이끌었으며 반도체 클러스터 조성, 벤처투자의 수도권 편중, 국산으로 둔갑한 CCTV의 공공기관 납품 문제 등을...",
+    "url": "https://www.daejonilbo.com/news/articleView.html?idxno=2321312",
+    "publisher": "daejonilbo.com",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "[연합뉴스 이 시각 헤드라인] - 18:00",
+    "description": "■ 中 \"미중 정상, 반도체 협력 합의…한반도 문제 등 논의\" 도널드 트럼프 미국 대통령과 시진핑 중국 국가주석이 15일(현지시간) 미국에서 만나 한반도 문제와 반도체 대(對)중국 수출 문제, 대만 문제 등을...",
+    "url": "https://www.yna.co.kr/view/AKR20261216163600011?input=1195m",
+    "publisher": "yna.co.kr",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "李·트럼프, 19일 정상회담 개최… 마러라고서 핵잠·전작권 논의",
+    "description": "중국 관영 신화통신은 두 정상이 한반도와 일본, 대만 문제 및 대중국 반도체 수출 등을 논의하고 미·중 관계와 공동 관심사에 대해 의견을 교환했다고 전했다. 신화통신은 양국 정상이 중요한 합의점을 도출했다고...",
+    "url": "https://www.segye.com/newsView/20261216516546?OutUrl=naver",
+    "publisher": "segye.com",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "미중 정상 한반도 문제 논의…북미대화 재개 주목",
+    "description": "트럼프 대통령은 중국에 더 많은 반도체를 수출할 의향을 밝혔고, 양국 정상은 반도체 협력에 합의했습니다. 초지능 AI 안전장치 마련과 내년 1월 10일 만료되는 무역휴전 연장에 관한 합의는 발표되지 않았습니다. 트럼프...",
+    "url": "http://www.yonhapnewstv.co.kr/news/MYH202612161757254QY",
+    "publisher": "yonhapnewstv.co.kr",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "미·중·러 입김에 휘둘린 G20… 핵심 현안 비켜간 ‘도럴선언’",
+    "description": "미국과 중국은 내년 1월이 시한인 무역휴전 연장 여부를 놓고 팽팽한 줄다리기를 하고 있으며, 양국은 각각 반도체와 희토류 수출 통제라는 무기를 들고 타협점을 모색하고 있다. 이런 상황이 도럴 선언에 은연중...",
+    "url": "https://www.busan.com/view/busan/view.php?code=2026121617522250794",
+    "publisher": "busan.com",
+    "pub_date": "2026-12-16"
+   },
+   {
     "title": "내년 금리 부담 본격화 우려…전문가들 '안정 운용' 주문",
     "description": "권 1차관은 내년에도 수출과 투자를 중심으로 우리 경제가 양호한 성장 흐름을 이어갈 것으로 예상되지만... 권 1차관은 특히 글로벌 반도체 경기가 우리 경제에 미치는 영향이 크게 확대된 만큼 AI·반도체 업황...",
     "url": "https://www.nocutnews.co.kr/news/6622978?utm_source=naver&utm_medium=article&utm_campaign=20261216175527",
     "publisher": "nocutnews.co.kr",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "최태원 \"이젠 AI 네이티브…기업 존재방식 싹 바뀔 것\"",
-    "description": "제조업 경쟁력을 앞세워 수출을 늘리고 이를 토대로 내수를 키운 기존 모델이 한계에 맞닥뜨렸다는... 1953년 선경직물에서 출발한 SK가 정유와 통신, 반도체로 주력 사업을 바꾼 뒤 AI와 에너지 기업으로 성장한 것처럼...",
-    "url": "https://www.hankyung.com/article/2026121646471",
-    "publisher": "hankyung.com",
     "pub_date": "2026-12-16"
    },
    {
@@ -603,6 +694,13 @@
     "pub_date": "2026-12-16"
    },
    {
+    "title": "최태원 \"대한민국 경제에 남은 시간은 5년, AI 생산하는 나라로 바뀌어...",
+    "description": "최 회장은 민간의 성장 기여도가 떨어진 가운데 반도체 산업 의존도가 지나치게 높아졌다는 분석을... 최 회장은 \"상품을 수출하는 나라에서 지능을 수출하는 나라로, AI를 소비하는 나라에서 지능을 생산하는 나라로...",
+    "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454661",
+    "publisher": "businesspost.co.kr",
+    "pub_date": "2026-12-16"
+   },
+   {
     "title": "최태원 \"한국 경제에 남은 시간 5년\" 경고…AI 중심 성장모델 전환 제안",
     "description": "반도체 중심의 산업 구조와 수출 주도형 제조업에 의존하는 기존 성장 방식에서 벗어나 인공지능(AI)을 중심으로 성장모델을 전환해야 한다는 제안이다. 최 회장은 16일 출간한 저서 '최태원의 질문'에서 한국 경제의...",
     "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000094344",
@@ -610,10 +708,10 @@
     "pub_date": "2026-12-16"
    },
    {
-    "title": "최태원 \"대한민국 경제에 남은 시간은 5년, AI 생산하는 나라로 바뀌어...",
-    "description": "최 회장은 민간의 성장 기여도가 떨어진 가운데 반도체 산업 의존도가 지나치게 높아졌다는 분석을... 최 회장은 \"상품을 수출하는 나라에서 지능을 수출하는 나라로, AI를 소비하는 나라에서 지능을 생산하는 나라로...",
-    "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454661",
-    "publisher": "businesspost.co.kr",
+    "title": "최태원 \"이젠 AI 네이티브…기업 존재방식 싹 바뀔 것\"",
+    "description": "제조업 경쟁력을 앞세워 수출을 늘리고 이를 토대로 내수를 키운 기존 모델이 한계에 맞닥뜨렸다는... 1953년 선경직물에서 출발한 SK가 정유와 통신, 반도체로 주력 사업을 바꾼 뒤 AI와 에너지 기업으로 성장한 것처럼...",
+    "url": "https://www.hankyung.com/article/2026121646471",
+    "publisher": "hankyung.com",
     "pub_date": "2026-12-16"
    },
    {
@@ -622,107 +720,79 @@
     "url": "https://www.newsis.com/view/NISX20261216_0003911963",
     "publisher": "newsis.com",
     "pub_date": "2026-12-16"
-   },
-   {
-    "title": "은퇴 못하는 아빠, 취업 못하는 아들…뒤바뀐 출근길 풍경",
-    "description": "非반도체 산업 부진이 근본 원인…구직수당·공공 일자리는 미봉책 청년층 고용률과 경제활동참가율이... 있다”며 “수출 중심의 경제성과가 내수·민생 전반으로 조속히 확산될 수 있도록 역량을 집중하는 것이...",
-    "url": "https://www.hankyung.com/article/2026121645901",
-    "publisher": "hankyung.com",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "내년도 첩첩산중… 카드업계, 끝나지 않는 '혹한기'",
-    "description": "한국신용평가(이하 한신평)는 지난 14일 '2027년 신용카드 산업 전망' 보고서를 통해 \"내년 경제성장률은 반도체 수출 호조, 설비투자 확대 등으로 양호할 것으로 보이지만 실질 소비 회복까지 연결되는 데는 불확실성이...",
-    "url": "https://www.sisaweek.com/news/articleView.html?idxno=239585",
-    "publisher": "sisaweek.com",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "트럼프 \"中에 더 많은 반도체 수출 용의\"",
-    "description": "미국의 대중 첨단 반도체 수출규제를 둘러싼 갈등이 이어지는 가운데 미국이 규제 완화에 나설지 주목된다. 미·중 양국 정상은 15일(현지시간) 미국 플로리다주 마이애미의 트럼프 내셔널 도럴 리조트에서 주요 20개국(G20)...",
-    "url": "https://www.mk.co.kr/article/12235931",
-    "publisher": "mk.co.kr",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "미중 정상, 반도체만 협력 합의…무역휴전·AI 안전장치는 無",
-    "description": "트럼프 대통령은 시 주석에게 대중국 반도체 수출을 확대할 용의가 있다고 밝혔다. 대만 문제에서는 기존 정책을 재확인하고, 대만 지도자의 생각과 행동은 지지하지 않는다고 했다. 양국 정상은 일본·한반도 문제에...",
-    "url": "https://www.etnews.com/20261216000422",
-    "publisher": "etnews.com",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "AI 투자 불안에도 메모리 수요 '견조'···마이크론 실적 '촉각'",
-    "description": "메모리 반도체 수출과 장기공급계약이 견조한 흐름을 보이는 가운데, 증권가는 오는 18일 마이크론 실적 발표에 주목하고 있다. 16일 한국거래소에 따르면 삼성전자는 전 거래일 대비 1.34% 오른 17만4000원...",
-    "url": "http://www.finomy.com/news/articleView.html?idxno=270204",
-    "publisher": "finomy.com",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "美, 무역법 301조 앞세워 상호관세 대응",
-    "description": "이효영 국립외교원 교수는 16일 국회에서 열린 '수출 중소기업 관세 환급 지원 체계 구축을 위한 토론회'에서... 보편관세와 국가별 상호관세를 부과하는 한편 철강·알루미늄·자동차·반도체 등 전략 품목에 대한 관세도...",
-    "url": "https://kidd.co.kr/news/248519",
-    "publisher": "kidd.co.kr",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "삼전닉스 중심 반도체 소부장…판로 확대가 과제 [기술 다시 공장(27)]",
-    "description": "우리 사법부의 강제징용 배상 판결에 일본이 소부장 수출규제로 대응하자 국산화 필요성이 높아진 겁니다.다만 아직까지 반도체 소부장 국산화율은 30% 수준에 그칩니다.국내 반도체 시장이 삼성전자와 SK하이닉스 두...",
-    "url": "https://news.mtn.co.kr/article/2026121616111612537",
-    "publisher": "news.mtn.co.kr",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "미국이 미중 관세휴전 ‘단기 연장’ 선호…새 협상 대신 중국 이행 점...",
-    "description": "희토류 외에 중국의 미국산 농산물 구매와 첨단 반도체 수출 규제도 협의 현안으로 거론된다. 트럼프 행정부의 한 고위 당국자는 만찬이 끝난 뒤 따로 발표할 내용은 없다고 밝혔다.휴전의 배경에는 관세 전쟁이 있다....",
-    "url": "https://www.wikitree.co.kr/articles/1183846",
-    "publisher": "wikitree.co.kr",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "아슬아슬 코스피…올 상승분 모두 반납한 나스닥",
-    "description": "도널드 트럼프 미국 대통령이 시진핑 중국 주석에게 “중국에 더 많은 반도체를 수출할 의향이 있다”고 밝혔다는 중국 신화통신의 보도가 전해지면서다. 미래에셋증권은 최근 반도체 투자심리를 악화시킨 미국의...",
-    "url": "https://www.hankyung.com/article/2026121646121",
-    "publisher": "hankyung.com",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "급락세는 일단 멈췄지만 … 방어株라던 은행도 '불안'",
-    "description": "장중 한때 5000선이 무너지기도 했지만, 미·중 정상회담에서 대중 반도체 수출에 대한 긍정적 메시지가 나왔다는 언론 보도가 전해지자 반등에 성공했다. 하지만 이날도 외국인은 코스피 시장에서 9831억원 규모의...",
-    "url": "https://www.mk.co.kr/article/12235900",
-    "publisher": "mk.co.kr",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "11월 취업자 증가 10만명 밑돌아...청년 고용률 31개월째 뒷걸음질",
-    "description": "재정경제부 관계자는 “반도체 수출 호조 개선 흐름이 시차를 두고 제조업 생산과 그와 연관된 고용에까지 영향을 주고 있는 것으로 보인다”고 분석했다. 연령별로는 청년층 고용 부진이 이어졌다. 15~29세...",
-    "url": "https://www.sedaily.com/article/20127552?ref=naver",
-    "publisher": "sedaily.com",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "'반도체 윈윈' 절충나선 美中 … 무역휴전 연장은 여전히 안갯속",
-    "description": "신화통신에 따르면 트럼프 대통령은 미국의 대만 정책에는 변함이 없으며, 미국이 중국에 더 많은 반도체를 수출할 의향이 있다고 말했다. 대만 문제는 지난달 중국 선전에서 열린 정상회담 때 트럼프 대통령이 언급한 바...",
-    "url": "https://www.mk.co.kr/article/12235891",
-    "publisher": "mk.co.kr",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "젠슨 황, CES 2027서 대외 활동 재개 전망",
-    "description": "엔비디아가 서버 소유권을 유지함으로써 미국의 수출 규제 대상 기업에 AI 반도체가 재판매되는 것을 막겠다는 취지다. 황 CEO는 그동안 CES와 엔비디아 개발자 콘퍼런스(GTC) 등 주요 IT 행사에서 신기술과 사업...",
-    "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003548",
-    "publisher": "it.chosun.com",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "\"한국에 남은 시간 5년뿐 … 새 성장모델 설계해야\"",
-    "description": "최 회장은 16일 AI 산업 전략에서 수출 중심 경제의 한계, 한일 경제협력의 필요성, AI 시대 교육 문제 등 우리... AI 시대에 한국 기업은 무엇으로 경쟁력을 확보할 것인지, 반도체 호황에 가려진 구조적 저성장을 어떻게...",
-    "url": "https://www.mk.co.kr/article/12235874",
-    "publisher": "mk.co.kr",
-    "pub_date": "2026-12-16"
    }
   ],
   "금융위원회": [
+   {
+    "title": "[업앤다운]보험주 상승 우세…인카금융 4.33%↓",
+    "description": "금융위원회는 준비금 적립 기준 완화를 검토하고 있으며 주요 보험사들은 창업 생태계 협력과 여행자보험 보장 확대, 아동·청소년 지원 프로그램을 전개했다. 자본 건전성 관리와 본업 경쟁력 제고, ESG...",
+    "url": "https://www.nspna.com/news/?mode=view&newsid=840959",
+    "publisher": "nspna.com",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "금융위, 한주에이알티·셀바스헬스케어 등 회계처리 위반에 과징금 24억...",
+    "description": "아주경제=신동근 기자 sdk6425@ajunews.com 서울 종로구 정부 서울청사 내 금융위원회 [사진=연합뉴스] 금융당국이 회계처리기준을 위반한 기업과 관계자, 외부감사인 등에 24억원 규모의 과징금을 부과했다....",
+    "url": "https://www.ajunews.com/view/20261216180140368",
+    "publisher": "ajunews.com",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "[핫이슈] 기업은행 노조, 총파업 91% 찬성…해법 못 찾은 총인건비제",
+    "description": "노조에 따르면 사측은 국책은행으로서 정부의 지침을 준수해야 하고 금융위원회의 승인이 필요한 사안이라는 이유로 요구사항을 수용하지 않았다. 은행연합회에 따르면 지난해 기업은행 임직원의 1인당 평균...",
+    "url": "http://www.newswatch.kr/news/articleView.html?idxno=82386",
+    "publisher": "newswatch.kr",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "증권사 유동성 규제 49곳 전체로 확대…중소형사 단계적 적용",
+    "description": "16일 금융위원회는 정례회의에서 이 같은 내용을 담은 금융투자업규정 개정안을 의결했다고 밝혔다. 개정 규정은 고시를 거쳐 2027년 1월 1일부터 시행될 예정이다. 현행 규제체계에서는 종투사 10곳과 이들을 제외한...",
+    "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=907048",
+    "publisher": "newsworks.co.kr",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "롯데 이어 현대카드도 뚫렸다...카드업계 '보안 사각지대' 재점검 시급",
+    "description": "롯데카드는 해당 사태로 개인정보보호위원회와 금융위원회로부터 각각 96억원과 50억원 등 총 146억원의 과징금을 부과받았으며, 약 두 달간 신규 회원 카드 발급 업무 일부가 정지되는 중징계를 받았다. 외연 확장이...",
+    "url": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196404",
+    "publisher": "wikileaks-kr.org",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "[권가림의 금만세] 수수료 상한 옥죄는 금융당국…보험료 인하 효과는 ...",
+    "description": "16일 금융권에 따르면 금융위원회는 최근 GA협회에 보험 판매수수료 지급 한도를 제한하는 행정지도가 시행되더라도 수수료 인하 폭은 1% 수준에 그칠 것이라는 입장을 전달한 것으로 알려졌다. 보험료에서 판매수수료가...",
+    "url": "https://www.ajunews.com/view/20261216143904375",
+    "publisher": "ajunews.com",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "내년부터 증권사 유동성 규제 23곳→49곳 확대…중소형사도 '의무화'",
+    "description": "금융위원회는 16일 제22차 정례회의를 열고 이같은 내용을 담은 '금융투자업규정' 개정안을 의결했다고 밝혔다. 현재는 종합금융투자사업자(종투사) 10곳과 종투사를 제외한 파생결합증권 발행사 13곳에만 1개월·3개월...",
+    "url": "http://www.newsprime.co.kr/news/article.html?no=759584",
+    "publisher": "newsprime.co.kr",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "[기업 인사이트] 정부도 인정한 자사주의 경제적 가치",
+    "description": "23일 금융위원회는 주식시장의 변동성이 확대되자 상장기업의 하루 자사주 매수주문 수량 제한을 3개월간 완화하기로 했다. 기업들이 보다 적극적으로 자사주를 매입해 증시 안정에 기여하도록 하겠다는 취지다. 그동안...",
+    "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261216010006630",
+    "publisher": "asiatoday.co.kr",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "가계대출 여력 2조원 밑으로…은행권 대출 조이기에 실수요자 부담",
+    "description": "금융위원회에 따르면 11월 은행권 가계대출은 전월보다 4조7000억원 증가해 증가 폭이 전월의 5조원보다 축소됐다. 주택담보대출은 기존에 승인된 집단대출 실행이 늘면서 증가 폭이 확대됐지만 신용대출 등 기타대출...",
+    "url": "https://www.g-enews.com/view.php?ud=202612161534366857cd0bfacc1c_1",
+    "publisher": "g-enews.com",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "레고랜드 사태 4년 만에…중소형 증권사도 유동성 규제 받는다",
+    "description": "com 서울 종로구 정부 서울청사 내 금융위원회 [사진=연합뉴스] 금융당국이 내년부터 중소형 증권사를 포함한 전체 증권사로 유동성비율 규제를 확대한다. 2022년 레고랜드 사태 당시 증권사들이 유동성 위기를...",
+    "url": "https://www.ajunews.com/view/20261216175439307",
+    "publisher": "ajunews.com",
+    "pub_date": "2026-12-16"
+   },
    {
     "title": "24시간 외환시장 야간 거래 비중 16.1%→24% 커졌다",
     "description": "회의에는 재경부와 금융위원회, 한은, 금융감독원 등이 참석했다. 정부에 따르면 지난 7월 6일 24시간 운영을 시작한 외환시장은 사고나 장애 없이 거래가 이뤄지고 있다. 은행간시장 현물환 거래량은 하루 평균 173억...",
@@ -738,17 +808,17 @@
     "pub_date": "2026-12-16"
    },
    {
-    "title": "기업은행 노사, '임금 협상' 중노위 조정 결렬…21일 총파업 예고",
-    "description": "하지만 은행 측은 국책은행이자 기타공공기관인 만큼 공기업·준정부기관 예산운용 지침을 따라야 하는 데다 주요 임금 등 예산안은 금융위원회가 확정하기 때문에 요구사항 수용을 거부한 것으로 전해진다.한편...",
-    "url": "https://news.mtn.co.kr/article/2026121617394789939",
-    "publisher": "news.mtn.co.kr",
-    "pub_date": "2026-12-16"
-   },
-   {
     "title": "내년부터 증권사 49곳 유동성 규제…2029년 종투사 100% 적용",
     "description": "16일 금융위원회는 제22차 정례회의를 열고 증권사의 유동성 위험관리 역량과 위기 대응력 강화를 위한 금융투자업규정 개정안을 의결했다. 기존에는 종투사 10곳과 종투사를 제외한 파생결합증권 발행사 13곳에만...",
     "url": "http://www.popcornnews.net/news/articleView.html?idxno=144425",
     "publisher": "popcornnews.net",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "기업은행 노사, '임금 협상' 중노위 조정 결렬…21일 총파업 예고",
+    "description": "하지만 은행 측은 국책은행이자 기타공공기관인 만큼 공기업·준정부기관 예산운용 지침을 따라야 하는 데다 주요 임금 등 예산안은 금융위원회가 확정하기 때문에 요구사항 수용을 거부한 것으로 전해진다.한편...",
+    "url": "https://news.mtn.co.kr/article/2026121617394789939",
+    "publisher": "news.mtn.co.kr",
     "pub_date": "2026-12-16"
    },
    {
@@ -780,13 +850,6 @@
     "pub_date": "2026-12-16"
    },
    {
-    "title": "금감원 노조, 직접 교섭 촉구 1인 시위…한은·예보도 연대",
-    "description": "금융감독원 노동조합이 금융위원회의 내년도 금감원 예산안 심의에 맞춰 직접 교섭을 요구하며 거리로 나섰다. 한국은행과 예금보험공사 노조위원장도 현장을 찾아 금융감독의 독립성과 금융안정 유관기관 간 연대...",
-    "url": "https://www.dailian.co.kr/news/view/1728263/?sc=Naver",
-    "publisher": "dailian.co.kr",
-    "pub_date": "2026-12-16"
-   },
-   {
     "title": "저축은행도 족쇄…단일레버리지 규제 수위 높인다",
     "description": "금융위원회는 오늘 이러한 내용을 반영해 상호저축은행법 시행령과 상호저축은행업감독규정을 고치겠다고 밝혔습니다. 우선 레버리지 상품을 사거나 갖고 있을 때, 레버리지 배율을 곱한 금액으로 계산해야 합니다....",
     "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612160121&t=NNv",
@@ -794,77 +857,28 @@
     "pub_date": "2026-12-16"
    },
    {
-    "title": "원·달러 선도은행 평가 개편.. 밤 11시~새벽 2시 거래 실적 3배 반영",
-    "description": "이번 회의에서는 금융위원회와 한국은행, 금융감독원 등이 참석하여 지난 7월 6일부터 24시간 운영 중인 외환시장의 거래 동향과 원화 국제결제망 가동 준비 상황을 점검했다. 외환시장 운영시간 연장 이후 은행 간...",
-    "url": "https://www.smarttoday.co.kr/ko-kr/articles/114687",
-    "publisher": "smarttoday.co.kr",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "증권사 유동성 규제 23곳서 49곳으로 확대…중소형사 5년간 단계 적용",
-    "description": "금융위원회는 16일 제22차 정례회의를 열고 이 같은 내용의 금융투자업규정 개정안을 의결했다고 밝혔다. 현재는 종합금융투자사업자(종투사) 10개사와 종투사를 제외한 파생결합증권 발행사 13개사에만 1개월 및 3개월...",
-    "url": "https://biz.chosun.com/stock/stock_general/2026/12/16/PZEYLUHZPZB4NA5J4LX5KKNUUU/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-    "publisher": "biz.chosun.com",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "신현송 한은 총재, 세종 이전설에 제동…\"심장을 몸에서 분리하는 것\"",
-    "description": "이번 논란은 정부가 추진하는 2차 중앙부처 이전 계획에서 금융위원회의 세종시 이전이 확정된 뒤 금융 유관기관까지 지방으로 옮기는 방안이 거론되면서 불거졌다. 최근에는 2029년 한은 세종 이전을 추진한다는 관측까지...",
-    "url": "https://www.jemin.com/news/articleView.html?idxno=852268",
-    "publisher": "jemin.com",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "금융위, '회계처리 위반' 한주에이알티 등 제재…과징금 24억원",
-    "description": "금융위원회가 회계처리기준을 위반해 재무제표를 작성·공시한 한주에이알티(058450), 셀바스헬스케어(208370), 대우산업개발과 회사 관계자 등에 제재를 내렸다. 금융위는 16일 제22차 정례회의를 열고 이들 회사와...",
-    "url": "https://www.news1.kr/finance/general-stock/6389315",
-    "publisher": "news1.kr",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "[메가이슈분석] 한국은행 세종 이전 논란…통화정책 독립성 쟁점 부상",
-    "description": "정부가 지난 10월 13일 발표한 2차 중앙행정기관 이전 계획에 금융위원회와 금융정보분석원이 포함되면서 금융 유관기관의 추가 이전 가능성이 거론돼 왔다. ▲ 16일 신현송 한국은행 총재는 ‘직원 여러분께 드리는 글’을...",
-    "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065600835641889",
-    "publisher": "megaeconomy.co.kr",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "금융연구기관 간담회, 발언하는 이억원 금융위원장",
-    "description": "이억원 금융위원장이 16일 서울 종로구 정부서울청사에서 열린 금융연구기관 간담회에서 발언하고 있다. 2026.12.16 [금융위원회 제공. 재판매 및 DB 금지]",
-    "url": "https://www.yna.co.kr/view/PYH20261216206500013?input=1196m",
-    "publisher": "yna.co.kr",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "헛다리 짚은 민주당 전북 최고위, 현안은 이성윤 한민수만 언급",
-    "description": "금융중심지 지정과 관련해서는 금융위원회가 올해 안에 심의와 지정을 마무리하겠다고 밝혔지만 아직 결과가 나오지 않고 있다\"며 정부와 민주당의 적극적인 대응을 주문했다. 새만금 국제공항에 대해서도 \"소송 결과만...",
-    "url": "http://www.jeollailbo.com/news/articleView.html?idxno=820061",
-    "publisher": "jeollailbo.com",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "전 증권사 '위기 유동성' 의무 관리 시대…2027년부터 조정유동성비율 ...",
-    "description": "금융위원회는 16일 제22차 정례회의를 열고 증권사 유동성 관리 강화를 위한 금융투자업규정 개정안을 의결했다고 밝혔다. 그동안 유동성비율 규제는 종합금융투자사업자(종투사) 10개사와 종투사를 제외한...",
-    "url": "https://www.imaeil.com/page/view/2026121617314596050",
-    "publisher": "imaeil.com",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "유동성비율 규제 전체 증권사로 확대",
-    "description": "금융위원회는 16일 열린 금융위 정례회의에서 이런 내용을 담은 금융투자업규정 개정을 의결했다고 밝혔다. 기준 유동성 규제 체계는 10개 종투사와 종투사를 제외한 13개 파생결합증권 발행사에 한해 1개월 및 3개월...",
-    "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612161723114220672",
-    "publisher": "dnews.co.kr",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "신현송, 한은 지방 이전설에 반대 표명…\"행정기관 아니다\"",
-    "description": "긴급 간부회의 소집…중앙은행 독립성 훼손·대외신인도 악영향 우려 한은 노조도 이전 반대 성명…본점 이전 위해선 법 개정 필요 금융위원회의 세종 이전이 확정된 데 이어 한국은행도 지방 이전 대상으로 거론되자...",
-    "url": "https://www.sisajournal.com/news/articleView.html?idxno=397797",
-    "publisher": "sisajournal.com",
+    "title": "금감원 노조, 직접 교섭 촉구 1인 시위…한은·예보도 연대",
+    "description": "금융감독원 노동조합이 금융위원회의 내년도 금감원 예산안 심의에 맞춰 직접 교섭을 요구하며 거리로 나섰다. 한국은행과 예금보험공사 노조위원장도 현장을 찾아 금융감독의 독립성과 금융안정 유관기관 간 연대...",
+    "url": "https://www.dailian.co.kr/news/view/1728263/?sc=Naver",
+    "publisher": "dailian.co.kr",
     "pub_date": "2026-12-16"
    }
   ],
   "부동산 정책": [
+   {
+    "title": "참여연대 “초광역특구법, 기업 특혜 치중돼…노동자·주민 참여 보장해...",
+    "description": "약화시켜 부동산 개발이익을 목적으로 한 사업 추진을 부추길 우려가 있다”고 지적했다. 또 5개 법안에 공통으로 담긴 보조금, 정책펀드, 금융지원, 조세·부담금 감면 등 기업지원이 중첩된다며 “공적 재원이...",
+    "url": "https://www.hani.co.kr/arti/society/labor/1292327.html",
+    "publisher": "hani.co.kr",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "우리은행, 기업대출 8조원 늘렸지만…부실채권 관리 과제",
+    "description": "다만 부동산 경기 회복이 지연될 경우 담보자산의 가치와 실제 채권 회수 가능성이 달라질 수 있는 만큼 담보부 여신에 대한 지속적인 점검이 필요하다. 정부의 생산적 금융 확대 정책은 정 행장의 추가 임기에도...",
+    "url": "http://www.srtimes.kr/news/articleView.html?idxno=220554",
+    "publisher": "srtimes.kr",
+    "pub_date": "2026-12-16"
+   },
    {
     "title": "이재명 정부, 레임덕 위기…“대통령 스타일과 국정기조 전환해야”",
     "description": "길게는 6·3 지방선거, 8·17 더불어민주당 전당대회를 거치며 전통적 지지층 내부 갈등이 심화하고, 부동산... 위해서는 정책적 효능감으로는 부족하다”고 말했다. 김 대표는 “땜질식 대증요법으로는 이제는 불가능하다....",
@@ -901,13 +915,6 @@
     "pub_date": "2026-12-16"
    },
    {
-    "title": "[메가이슈분석] 한국은행 세종 이전 논란…통화정책 독립성 쟁점 부상",
-    "description": "한국은행 본점의 세종시 이전 가능성이 제기되면서 중앙은행의 독립성과 통화정책 운영체계가 논쟁의 중심에... 신규 청사 구축에 필요한 재정 부담, 기존 부동산과 금융 인프라 활용 방안, 전문인력 확보 및 유지...",
-    "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065600835641889",
-    "publisher": "megaeconomy.co.kr",
-    "pub_date": "2026-12-16"
-   },
-   {
     "title": "[천지일보 사설] 대출 규제 풀고 시장경제에 맡겨야 한다",
     "description": "정부는 부동산 가격을 안정시키겠다는 명분으로 대출 한도를 제한하고 있지만 수요 억제와 대출 규제만으로... 문재인 정부 시절에도 강력한 대출 규제와 수요 억제 정책이 시행됐지만 집값은 오히려 크게 상승했다. 이는...",
     "url": "https://www.newscj.com/news/articleView.html?idxno=3458129",
@@ -915,8 +922,15 @@
     "pub_date": "2026-12-16"
    },
    {
+    "title": "[메가이슈분석] 한국은행 세종 이전 논란…통화정책 독립성 쟁점 부상",
+    "description": "한국은행 본점의 세종시 이전 가능성이 제기되면서 중앙은행의 독립성과 통화정책 운영체계가 논쟁의 중심에... 신규 청사 구축에 필요한 재정 부담, 기존 부동산과 금융 인프라 활용 방안, 전문인력 확보 및 유지...",
+    "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065600835641889",
+    "publisher": "megaeconomy.co.kr",
+    "pub_date": "2026-12-16"
+   },
+   {
     "title": "돈 풀고 부동산 챙기기…'조희대·한준호' 역풍에도 민주 연일 '헛발질...",
-    "description": "이에 민주당은 2030을 비롯해 민심 달래기용으로 '반도체 세수 나누기', '청년 부동산 챙기기'에 나서고... 민주당의 정책 성과를 앞세웠습니다. 김 대표는 \"정부가 9월에 발표한 주거안정 플랜에 공적주택 119만 호 공급...",
+    "description": "이에 민주당은 2030을 비롯해 민심 달래기용으로 '반도체 세수 나누기', '청년 부동산 챙기기'에 나서고... 민주당의 정책 성과를 앞세웠습니다. 김 대표는 \"정부가 9월에 발표한 주거 안정 플랜에 공적주택 119만호 공급...",
     "url": "http://www.newstomato.com/ReadNews.aspx?no=1324493&inflow=N",
     "publisher": "newstomato.com",
     "pub_date": "2026-12-16"
@@ -957,17 +971,17 @@
     "pub_date": "2026-12-16"
    },
    {
-    "title": "웨이버스, 상장 4년 만에 첫 현금배당…배당성향 35%",
-    "description": "2004년 설립된 웨이버스는 국토·지적·부동산 등 공공 공간정보 시스템 분야에서 입지를 다져왔다. 상장... 확보하겠다”며 “성장 투자와 주주환원이 선순환하는 밸류업 정책을 강력히 추진할 것”이라고 강조했다.",
-    "url": "https://www.sentv.co.kr/article/view/sentv202612160206",
-    "publisher": "sentv.co.kr",
-    "pub_date": "2026-12-16"
-   },
-   {
     "title": "한은 \"부동산 PF, 개별 차원 넘어 업권 간 연쇄 부실 가능성 면밀 점검해...",
     "description": "연구진은 대출·보증으로 연결된 주체들 사이의 연쇄 부실을 감안해 부동산 프로젝트파이낸싱(PF)... 공유하고 정책적으로 공조해야 한다고 강조했다. 이민영 과장은 분석에 대해 \"2024년 말 데이터로 가상의...",
     "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=408095",
     "publisher": "fntoday.co.kr",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "웨이버스, 상장 4년 만에 첫 현금배당…배당성향 35%",
+    "description": "2004년 설립된 웨이버스는 국토·지적·부동산 등 공공 공간정보 시스템 분야에서 입지를 다져왔다. 상장... 확보하겠다”며 “성장 투자와 주주환원이 선순환하는 밸류업 정책을 강력히 추진할 것”이라고 강조했다.",
+    "url": "https://www.sentv.co.kr/article/view/sentv202612160206",
+    "publisher": "sentv.co.kr",
     "pub_date": "2026-12-16"
    },
    {
@@ -990,23 +1004,16 @@
     "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=317871",
     "publisher": "straightnews.co.kr",
     "pub_date": "2026-12-16"
-   },
-   {
-    "title": "[오늘의 하남소식] 하남시",
-    "description": "하남시가 생활밀착형 주소정책으로 행정안전부장관 기관 표창을 수상하고 특별교부세 4천만원을... 아울러, 공인중개사 연수교육 현장과 중개사무소를 직접 방문해 도로명주소 활용을 홍보하며 부동산 거래 현장에서도...",
-    "url": "http://www.financialreview.co.kr/news/articleView.html?idxno=47212",
-    "publisher": "financialreview.co.kr",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "강남구의회 경제도시위, 2027년도 예산안 심사… 재정 효율성과 사업 실...",
-    "description": "일자리정책과, 세무관리과, 재산세과, 지방소득세과 등 6개 부서가 심사 대상에 포함됐다. 도시환경국은 주택과, 재건축사업과, 도시계획과, 건축과, 환경과, 공원녹지과, 부동산정보과 등 7개 부서가 대상이었다....",
-    "url": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1323349",
-    "publisher": "jeonmae.co.kr",
-    "pub_date": "2026-12-16"
    }
   ],
   "자사주 소각": [
+   {
+    "title": "[기업 인사이트] 정부도 인정한 자사주의 경제적 가치",
+    "description": "자사주 소각에 따른 주가 상승이 있다면 부당한 처분에 대한 우려가 해소되거나 경영진의 주주환원 의지가 확인되는 데서 비롯된다고 보는 것이 타당하다.이번 금융당국의 조치는 자사주 매입이 기업과 자본시장의 안정에...",
+    "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261216010006630",
+    "publisher": "asiatoday.co.kr",
+    "pub_date": "2026-12-16"
+   },
    {
     "title": "\"늦더라도 산타는 온다…기름값 내리면 썰매도 속도 낸다\"",
     "description": "주주환원(배당·자사주 소각 등)에 적극적인 기업도 눈여겨볼 만하다고 했다. 1억 원을 어떻게 굴리겠느냐는 질문에는 현금과 주식, 채권에 3분의 1씩 나눠 두는 게 안정적이라고 답했다. 코스피가 5000선 부근에서 바닥을...",
@@ -1029,17 +1036,17 @@
     "pub_date": "2026-12-16"
    },
    {
-    "title": "[2026 IT결산⑥] 두 번 미뤄진 카카오 인적분할···계열사 분쟁에 주주...",
-    "description": "당초 카카오X가 분할 이후 추진하려던 3000억원 규모의 자사주 매입·소각 가운데 절반을 앞당겨, 1500억원을 한도로 사들인 자사주 474만5366주를 지난 8일 전량 소각했다. 나머지 1500억원은 분할 이후 내년 안에 카카오X가...",
-    "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=425814",
-    "publisher": "sisajournal-e.com",
-    "pub_date": "2026-12-16"
-   },
-   {
     "title": "ROE 20% 찍고도 PBR 0.6배 갇힌 증권주…만년 저평가 경고등",
     "description": "회사가 벌어들인 이익을 신사업 등 내부 재투자, 현금배당, 자사주 매입·소각 중 어디에 투입하는 게 주주에게 가장 유리한지 따지는 기준이 없다는 뜻이다.설용진 iM증권 연구원은 \"지속적으로 성장하는 회사는...",
     "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261216010006886",
     "publisher": "asiatoday.co.kr",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "[2026 IT결산⑥] 두 번 미뤄진 카카오 인적분할···계열사 분쟁에 주주...",
+    "description": "당초 카카오X가 분할 이후 추진하려던 3000억원 규모의 자사주 매입·소각 가운데 절반을 앞당겨, 1500억원을 한도로 사들인 자사주 474만5366주를 지난 8일 전량 소각했다. 나머지 1500억원은 분할 이후 내년 안에 카카오X가...",
+    "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=425814",
+    "publisher": "sisajournal-e.com",
     "pub_date": "2026-12-16"
    },
    {
@@ -1134,13 +1141,6 @@
     "pub_date": "2026-12-16"
    },
    {
-    "title": "SK㈜, 임직원 보상용 자사주 73만주 추가 소각…총 8.9조원 규모",
-    "description": "16일 업계에 따르면, SK㈜는 이사회를 열고 기존 자사주 소각 물량에 보통주 73만 688주를 추가하기로 의결했다. 이에 따라 총 소각 물량은 기존 1469만 4388주에서 1542만 5076주(보통주 1542만 3289주·우선주 1787주)로...",
-    "url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631951",
-    "publisher": "mdtoday.co.kr",
-    "pub_date": "2026-12-16"
-   },
-   {
     "title": "[거래소 기관] 삼성전자·삼성전기 집중 매수…SK하이닉스 NAVER는 팔았다",
     "description": "금융업종에서는 배당과 자사주 소각 등 주주환원 정책이 투자 판단의 주요 요소로 작용하고 있다. 이 밖에 한국타이어앤테크놀로지와 삼성에스디에스, 삼성바이오로직스, 한화시스템, LG씨엔에스도 기관 순매수...",
     "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514854",
@@ -1149,6 +1149,34 @@
    }
   ],
   "기업 실적": [
+   {
+    "title": "부산TP, 성장사다리 우수기업 6개 社 표창…기술개발·사업화 성과 공유",
+    "description": "'2026년 부산지역기업 성장 사다리 지원사업 성과공유회' 현장 부산테크노파크는 16일 호텔농심 부산에서 '2026년 부산지역기업 성장 사다리 지원사업 성과공유회'를 개최하고, 올해 사업 추진 실적과 우수기업 사례를...",
+    "url": "https://www.gukjenews.com/news/articleView.html?idxno=3784230",
+    "publisher": "gukjenews.com",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "3Q 기업 실적 온도차 뚜렷…대기업 웃고 중소기업 성장세 둔화",
+    "description": "국내 외부감사대상 법인기업의 올해 3분기 성장성과 수익성, 재무건전성이 전반적으로 개선된 것으로 나타났다. 제조업을 중심으로 매출이 큰 폭으로 늘고 영업이익률도 상승했다. 다만 대기업과 중소기업 간...",
+    "url": "http://www.newsroad.co.kr/news/articleView.html?idxno=69679",
+    "publisher": "newsroad.co.kr",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "하이닉스 자사주 매입 약발 끝…18일 日 금리인상도 추가 악재 [머니닥...",
+    "description": "AI 산업의 성장 기대가 실제 기업 실적과 현금흐름으로 이어질 수 있을지에 대한 의구심이 확산되며 기술주와 반도체주 전반에 매도세가 나타났다. 미국 연방준비제도(Fed) 인사들의 잇따른 매파적 발언도 부담이다. 물가...",
+    "url": "https://www.mk.co.kr/article/12235951",
+    "publisher": "mk.co.kr",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "4대 금융 '순익 20조' 눈앞… 연말 조달비용·충당금 부담 변수",
+    "description": "가계대출 규제 속에서도 기업대출 확대를 통해 이자이익 성장세를 이어간 데다 비은행 부문의 수익성... 4대 금융지주 모두 역대 최대 실적 경신을 앞두고 있다. KB금융의 올해 당기순이익은 전년 대비 14.6% 증가한...",
+    "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261217010006915",
+    "publisher": "asiatoday.co.kr",
+    "pub_date": "2026-12-16"
+   },
    {
     "title": "상반기 호황 어디로…백화점, 연말 실적 '먹구름'",
     "description": "개별 기업의 실적에서도 이 같은 흐름이 나타나고 있습니다. 신세계백화점의 올해 1~11월 누적 총매출은 전년 동기 대비 9% 증가했지만, 지난달 총매출은 6866억원으로 1년 전보다 5.2% 감소했습니다. 롯데백화점도 이달...",
@@ -1234,17 +1262,17 @@
     "pub_date": "2026-12-16"
    },
    {
-    "title": "71조 대기업 법인세 일등 공신 '삼전닉스'",
-    "description": "AI 시장 확대와 데이터센터 투자 확대로 고대역폭메모리(HBM) 등 고부가 메모리 제품 수요가 늘면서 관련 기업의 실적과 법인세 납부액이 함께 뛰었다. SK하이닉스는 올해 3분기까지 23조3526억원의 법인세를...",
-    "url": "http://www.00news.co.kr/news/articleView.html?idxno=108905",
-    "publisher": "00news.co.kr",
-    "pub_date": "2026-12-16"
-   },
-   {
     "title": "경북연구원, 건설업 불황 돌파구로 해외 분쟁지역 재건사업 제안",
     "description": "이를 위해 경북도가 내년부터 지역 건설기업과 기자재 제조기업의 해외사업 실적, 기술력, 국제인증 보유 현황 등을 조사해 해외 진출 유망 기업을 발굴할 필요가 있다고 강조했다. 해외건설협회와...",
     "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094551",
     "publisher": "kyongbuk.co.kr",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "71조 대기업 법인세 일등 공신 '삼전닉스'",
+    "description": "AI 시장 확대와 데이터센터 투자 확대로 고대역폭메모리(HBM) 등 고부가 메모리 제품 수요가 늘면서 관련 기업의 실적과 법인세 납부액이 함께 뛰었다. SK하이닉스는 올해 3분기까지 23조3526억원의 법인세를...",
+    "url": "http://www.00news.co.kr/news/articleView.html?idxno=108905",
+    "publisher": "00news.co.kr",
     "pub_date": "2026-12-16"
    },
    {
@@ -1260,37 +1288,135 @@
     "url": "https://www.press9.kr/news/articleView.html?idxno=90297",
     "publisher": "press9.kr",
     "pub_date": "2026-12-16"
-   },
-   {
-    "title": "수출하고도 돌려받지 못한 관세 5억원…세관 직원이 찾아내",
-    "description": "정 주무관은 중소기업의 수출실적과 관세환급 신청 내역을 자체 분석하는 과정에서 미환급 기업 10곳을 찾아냈다. 이들 기업의 미환급금은 5억원 상당으로 업체당 평균 5000만원에 이른다. ▲ 왼쪽 다섯 번째 이종욱...",
-    "url": "https://www.ccdailynews.com/news/articleView.html?idxno=2457055",
-    "publisher": "ccdailynews.com",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "매출 부풀리기 막는다…금감원 \"한계기업 집중 감시\"",
-    "description": "금감원은 \"매출액은 기업실적을 판단하는 핵심 재무지표\"라며 \"이를 왜곡하면 투자자 피해를 초래하고 자본시장의 신뢰를 훼손할 수 있는 만큼 각별한 주의가 필요하다\"고 강조했다. #금감원, #회계부정, #상장폐지...",
-    "url": "https://www.g-enews.com/view.php?ud=202612161654177842153ddfb15a_1",
-    "publisher": "g-enews.com",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "OLED, 노트북·차량용으로 영역 확대…신도기연·이에스티 '신바람'",
-    "description": "OLED 장비와 검사·공정 관련 기업들이 포함됐지만, 단기 매물 부담과 개별 기업의 실적 및 수주 전망에 따라 주가가 약세를 나타냈다. 이와 함께 탑런토탈솔루션과 인베니아, 엘디티, 영우디에스피, 브이원텍, 베셀, DMS...",
-    "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514888",
-    "publisher": "pinpointnews.co.kr",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "원프레딕트 \"제조 AI, 공장 전체로 확산…수주 성장 기대\"",
-    "description": "제조 인공지능(AI) 전문기업 원프레딕트가 가파른 실적 성장세를 보이고 있다. 창립 10주년을 맞은 올해 상반기에만 지난해 연간 매출과 수주 실적을 모두 웃돌았다. 제조기업들이 AI 도입 범위를 확대하면서 향후...",
-    "url": "https://www.edaily.co.kr/News/Read?newsId=04211526645679176&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-    "publisher": "edaily.co.kr",
-    "pub_date": "2026-12-16"
    }
   ],
   "삼성전자": [
+   {
+    "title": "5천피 무너졌다가 또 간신히 회복…삼전닉스 반등",
+    "description": "삼성전자는 1.34% 올라 4 거래일 만에 상승했고, SK하이닉스는 1.82% 오른 117만 6천 원에 거래를 마쳤습니다. 두 종목 모두 하락 출발했지만 오전 중 반등했습니다. 코스닥은 1.08% 내린 732.52에 마감했습니다. [앵커]...",
+    "url": "https://biz.sbs.co.kr/article_hub/20000353256?division=NAVER",
+    "publisher": "biz.sbs.co.kr",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "TSMC, 삼성 안방 美 텍사스에 30조원 투자…2나노 경쟁 격화",
+    "description": "세계 최대 파운드리(반도체 위탁생산) 업체인 대만 TSMC가 삼성전자의 미국 반도체 생산 거점인 텍사스주에 30조원 이상을 투자해 2나노미터(㎚·10억분의 1m) 공장을 건설한다. 양사의 첨단 반도체 생산시설이 불과...",
+    "url": "https://www.joongang.co.kr/article/25488191",
+    "publisher": "joongang.co.kr",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "李-트럼프 18일 정상회담…골프 회동 없을 듯",
+    "description": "트럼프 행정부가 삼성전자, SK하이닉스 등 국내 반도체 기업에 미국 현지 메모리 공장 건설을 압박하는 가운데 두 정상 간 관련 언급이 나올 가능성도 있다. 관심을 모은 정상 간 ‘골프 회동’에 대해 청와대 관계자는...",
+    "url": "https://www.hankyung.com/article/2026121646621",
+    "publisher": "hankyung.com",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "\"반도체보다 이것 챙겨라\"… 운용사가 꼽은 2027년 투자 전략",
+    "description": "김정수 미래에셋자산운용 주식운용부문 상무는 내년 메모리 반도체 공급 부족과 삼성전자·SK하이닉스의 영업이익이 올해보다 50% 이상 증가할 것으로 예상되는 점을 들어 반도체 업황을 긍정적으로 전망했다....",
+    "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003564",
+    "publisher": "it.chosun.com",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "최원준號 삼성 MX 첫 전략회의…수익성 회복에 '프리미엄' 승부수 걸까",
+    "description": "아시아투데이 이지선 기자 = 삼성전자의 스마트폰 사업을 주도하게 된 최원준 DX부문 모바일경험(MX) 사업부장 사장이 글로벌 전략회의를 시작으로 본격적인 경영 행보에 나선다. 메모리 반도체 가격 상승으로 수익성이...",
+    "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261216010006755",
+    "publisher": "asiatoday.co.kr",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "용수·전력·부지 매듭진 '호남반도체'…이젠 실행 속도전",
+    "description": "삼성전자와 SK하이닉스가 조성안 수립 단계에서 투자 의향을 거듭 분명히 했고 잠재적 확장 가능성까지 확보해 사업이 구상을 넘어 실행 국면에 들어섰다. 16일 뉴시스 취재를 종합하면 전날 국무회의에서 의결된...",
+    "url": "https://www.newsis.com/view/NISX20261216_0003910760",
+    "publisher": "newsis.com",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "임원 연봉 동결한 삼성전자 완제품부문, 실적 부진 내년엔 극복할까",
+    "description": "삼성전자 완제품(DX) 부문 임원 600여 명 전원이 하반기 글로벌 전략회의 첫날인 16일, 내년 연봉을 동결하기로 했다. 경영진과 임원부터 실적 부진 책임을 통감하고, 내년 흑자 전환 결의를 다지자는 취지다. 올해...",
+    "url": "https://www.hankookilbo.com/news/article/A2026121615160000704?did=NA",
+    "publisher": "hankookilbo.com",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "삼성전자 DX 임원 연봉 동결에…동행노조 '성과보상도 반납해야'",
+    "description": "삼성전자 디바이스경험(DX)부문 전문 노조인 삼성전자노동조합 동행(동행노조)이 DX부문 임원 전원의 내년 연봉 동결 발표에 반발했다. 16일 동행노조는 임원 보상에서 급여 외 상여금과 주식보상이 상당한 비중을...",
+    "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=907018",
+    "publisher": "newsworks.co.kr",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "엇갈린 코스피·코스닥…하반기엔 코스닥만 오른 날 더 많았다",
+    "description": "상반기 증시 상승을 이끌었던 삼성전자와 SK하이닉스는 각각 178.57%, 307.07% 올랐으나 하반기 들어 48.59%, 56.42% 하락했다. 반면 코스닥 반도체 소재·부품·장비(소부장) 종목인 HPSP와 주성엔지니어링은 각각 23.33%, 27.46...",
+    "url": "https://www.etoday.co.kr/news/view/2661810",
+    "publisher": "etoday.co.kr",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "해운·필수소비재株 웃었다 [한경 프리미엄9 TODAY]",
+    "description": "김영민 토러스자산운용 대표는 삼성전자와 SK하이닉스의 내년 주주환원이 최대 400조원에 이를 것으로 전망했다. 자사주 매입과 배당 확대가 외국인 자금을 끌어들일 것으로 봤다. 해운·필수소비재株 웃었다 하반기...",
+    "url": "https://www.hankyung.com/article/2026121646541",
+    "publisher": "hankyung.com",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "“러트닉 미 상무, 지난해 8월 이 대통령에 삼성 지분 15% 요구”",
+    "description": "당시 삼성전자 주식이 주당 7만원대였던 것에 비춰보면 약 62조원, 현재 주가로는 약 150조원에 달하는 지분을 넘기라고 요구한 것이다. 이에 이 대통령은 격노하며 미국 방문을 취소할 수 있다고 경고했다고 이 매체는...",
+    "url": "https://www.hani.co.kr/arti/international/america/1292326.html",
+    "publisher": "hani.co.kr",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "“200만닉스 와도 본전 택도 없습니다”…레버리지 개미 ‘전원손실’",
+    "description": "NH투자·토스증권 투자자 수익률 분석 가격 2만원대서 5천원대 최근 6개월새 80% 떨어져 변동장에 ‘음의 복리’ 커져 주가 대비 낙폭 2배 넘어 거래량 줄며 괴리율 확대 삼성전자와 SK하이닉스가 각각 ‘30만전자’...",
+    "url": "https://www.mk.co.kr/article/12235953",
+    "publisher": "mk.co.kr",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "한국그린데이터, '이노비즈데이' 기술혁신 이노비즈협회장 표창 수상",
+    "description": "회사는 삼성전자, 현대건설, LS일렉트릭 등 20여 개 고객·파트너 현장에 그린OS를 공급하고 있다. 최근에는 자동차 부품기업 호원과 컸소시엄을 구성해 산업통상자원부 'AI 팩토리' 선도 과제인 국산 CT 센서 기반...",
+    "url": "https://www.mt.co.kr/future/2026/12/16/2026121614062111480",
+    "publisher": "mt.co.kr",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "2026 기업의 생물다양성 증진활동, 어떻게 달라졌나?",
+    "description": "◇사업장 주변 물길로 눈돌린 네이버와 삼성전자 네이버가 참여한 성남 탄천 복원사업은 도시의 물 관리와 생태계 보전을 결합한 사례다. 네이버는 지난 12월 2일 기후에너지환경부, 경기도, 성남시, 한국수자원공사...",
+    "url": "https://www.ekn.kr/web/view.php?key=20261215020323799",
+    "publisher": "ekn.kr",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "넥슨, 게임 밖에서도 이용자 잡는다…핵심 IP 경쟁력 강화",
+    "description": "넥슨이 삼성전자와 손잡고 게임과 일상을 연결하는 신규 서비스 ‘플레이커넥트’를 선보입니다. 게임에 접속하지 않는 시간에도 이용자와의 접점을 확대해 주력 게임의 흥행을 장기화한다는 전략으로 풀이됩니다....",
+    "url": "https://www.sentv.co.kr/article/view/sentv202612160073",
+    "publisher": "sentv.co.kr",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "[국민투자상품 ETF의 추락] 국민투자상품 ETF의 추락…하반기에만 '142조...",
+    "description": "특히 삼성전자와 SK하이닉스 주가 상승에 베팅하는 삼성·미래에셋자산운용의 단일종목 레버리지 ETF 4개는 반년 만에 순자산이 15조원대에서 2조원대로 급감했다. 이들 상품은 모두 1조 클럽에서 이탈했다....",
+    "url": "https://www.ajunews.com/view/20261216143957380",
+    "publisher": "ajunews.com",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "한국공학한림원 회장에 오세철 삼성물산 고문",
+    "description": "삼성전자 디바이스솔루션(DS)부문 최고기술책임자(CTO)를 지낸 송재혁 삼성전자 고문도 이날 신임 부회장단으로 선임됐다. 명재민 연세대 교수, 윤병석 SK디스커버리 사장, 윤지웅 과학기술정책연구원 원장, 임혜숙...",
+    "url": "https://www.hankyung.com/article/2026121644671",
+    "publisher": "hankyung.com",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "거실탈환 노리는 TV… 삼성·LG 'AI 차별화'로 승부수",
+    "description": "삼성전자와 LG전자가 차세대 TV 기술 개발에 공을 들이는 배경에는 이 같은 시장 구조의 변화가 자리하고 있다.16일 업계에 따르면 글로벌 최대 가전 전시회 CES 2027은 삼성전자와 LG전자가 TV 시장의 돌파구를 찾는...",
+    "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261217010006913",
+    "publisher": "asiatoday.co.kr",
+    "pub_date": "2026-12-16"
+   },
    {
     "title": "삼성 DX 임원 전원 연봉 동결…\"흑자 전환 총력\"",
     "description": "삼성전자 디바이스경험, DX부문 임원 전원이 내년 연봉을 동결하기로 했습니다. 스마트폰과 TV, 가전 등 완제품 사업이 사상 초유의 적자를 내며 부진에 빠지자, 임원진부터 책임을 통감하고 전열을 재정비하겠다는...",
@@ -1304,135 +1430,93 @@
     "url": "https://www.ajunews.com/view/20261216174709262",
     "publisher": "ajunews.com",
     "pub_date": "2026-12-16"
-   },
+   }
+  ],
+  "SK하이닉스": [
    {
-    "title": "D램 미세화 한계 앞…삼성·SK, 차세대 구조 경쟁",
-    "description": "삼성전자와 SK하이닉스가 D램의 집적도를 높이기 위해 새로운 메모리 구조를 연구하고 있다. 삼성전자는 메모리 셀을 수직으로 쌓는 3차원(3D) D램을, SK하이닉스는 데이터 저장용 커패시터를 제거한 D램을 개발하고...",
-    "url": "https://www.itdaily.kr/news/articleView.html?idxno=243736",
-    "publisher": "itdaily.kr",
+    "title": "참여연대 “초광역특구법, 기업 특혜 치중돼…노동자·주민 참여 보장해...",
+    "description": "참여연대는 법안들이 에스케이(SK)하이닉스 등 특정 재벌대기업의 투자 유치에 치우쳐 있다고 비판했다. 반도체 공동출자법인에 대해 지주회사 출자규제에서 손자회사 지분요건을 50% 이상으로 완화하는 특례...",
+    "url": "https://www.hani.co.kr/arti/society/labor/1292327.html",
+    "publisher": "hani.co.kr",
     "pub_date": "2026-12-16"
    },
    {
-    "title": "삼성전자, DX 임원 연봉 동결…책임경영 앞세워 위기 극복",
-    "description": "삼성전자 DX부문 임원 600여 명이 내년 연봉을 동결하며 책임경영에 동참한다. 스마트폰·TV·가전 등 주력 사업의 실적 부진이 이어지자 경영진부터 위기 극복에 나서고 흑자 전환 의지를 다지겠다는 취지다. 16일...",
-    "url": "https://www.1conomynews.co.kr/news/articleView.html?idxno=52154",
-    "publisher": "1conomynews.co.kr",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "FT \"러트닉, 한미 정상회담 직전 李에 삼성 지분 15% 요구\"",
-    "description": "러트닉 장관이 언급한 삼성은 삼성전자로 보인다. 상황을 파악한 트럼프 대통령은 러트닉 장관을 질책한 것으로 알려졌다. 미 행정부는 한국 측과 협의해 사태를 수습했고, 이 대통령은 예정대로 미국을 찾았다. 두...",
-    "url": "https://www.newdaily.co.kr/site/data/html/2026/12/16/2026121650350.html",
-    "publisher": "newdaily.co.kr",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "﻿삼성전자, 내년 1월부터 가전 이전설치비 인상…수리·출장비 이어 연...",
-    "description": "삼성전자가 내년 1월 1일부터 주요 가전제품의 이전 설치와 관리 비용을 인상한다. 대상 서비스는 에어컨, 냉장고, 세탁기, TV 등 주요 가전의 이전설치, 재설치, 철거 비용이며 정수기, 공기청정기, 에어드레서 등의...",
-    "url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632031",
-    "publisher": "mdtoday.co.kr",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "삼성·LG, CES서 AI 가전 승부…홈 생태계·제품 경쟁력 강화",
-    "description": "삼성전자와 LG전자가 CES 2027에서 휴머노이드 로봇을 앞세워 미래 사업 비전을 제시하는 동시에 기존 주력인 TV와 생활가전에서는 차별화 전략을 펼친다. LG전자가 로봇과 가전을 연결하는 AI 홈 생태계 구현에...",
-    "url": "https://www.thebigdata.co.kr/view.php?ud=2026121616350695920ecbf9426b_23",
-    "publisher": "thebigdata.co.kr",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "\"늦더라도 산타는 온다…기름값 내리면 썰매도 속도 낸다\"",
-    "description": "허 상무는 삼성전자와 SK하이닉스 주주들에게 2년을 기다릴 수 있다면 보유하고, 그게 어렵다면 내년 상반기에 포트폴리오 조정이 필요하다고 조언했다. 코스피 5000선에서 1억 원을 굴린다면 허 상무는 코스피가 장기...",
-    "url": "https://www.kpinews.kr/newsView/1065601232711746",
-    "publisher": "kpinews.kr",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "저축은행도 족쇄…단일레버리지 규제 수위 높인다",
-    "description": "가령 삼성전자 주식과, 삼성전자 2배 ETF를 각각 100억 원씩 보유할 경우 지금은 200억 원으로 단순 합산하지만, 앞으로는 레버리지 금액에 2를 곱한 300억 원으로 적용해야 합니다. 또 단일종목 레버리지 상품은 일반...",
-    "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612160121&t=NNv",
-    "publisher": "wowtv.co.kr",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "\"러트닉, 李대통령에 삼성 지분 15% 요구했다\" 외신 보도",
-    "description": "러트닉 장관이 언급한 삼성은 삼성전자인 것으로 보인다. 이에 이 대통령은 격분해 방미 일정 취소까지 거론했다고 소식통들은 전했다. 상황을 파악한 트럼프 대통령은 러트닉 장관을 질책했으며, 미 행정부는 사태...",
-    "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/16/2026121690231.html",
-    "publisher": "news.tvchosun.com",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "갤럭시워치7도 원UI 9 워치 업데이트 시작... 내 워치는 언제 받을까?",
-    "description": "삼성전자가 스마트워치용 최신 운영체제인 원UI 9 워치(ONE UI 9 Watch)의 업데이트 대상 모델을 확대하고 있어 사용자들의 관심을 끈다. 美 IT미디어 샘모바일은 현지시간 15일, 갤럭시워치 시리즈의 모델별 원UI 9 워치...",
-    "url": "https://www.betanews.net/article/view/beta202612160162",
-    "publisher": "betanews.net",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "퍼슬리 “내 병원 기록 꿰뚫는 AI 주치의… 의료 주도권, 환자에게 돌린...",
-    "description": "원래 삼성전자 전략마케팅팀에서 5년가량 근무했다. 일 자체는 재미있었지만, 대기업 조직 안에서 머무르기보다 하루빨리 나만의 비즈니스를 만들어야겠다는 생각이 커져 퇴사를 결심했다. 이후 여러 시행착오를 거쳐...",
-    "url": "https://it.donga.com/110156/",
-    "publisher": "it.donga.com",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "차세대 '갤럭시 탭 액티브 6' 출시 임박…와이파이 모델 美 FCC 인증 통과",
-    "description": "이미지 출처: 제품안전정보센터 삼성전자의 차세대 러기드 태블릿 '갤럭시 탭 액티브 6'가 미국 연방통신위원회(FCC) 인증을 통과했다. FCC 인증을 받은 모델은 SM-X310으로, TÜV 라인란트 인증 자료와 기존...",
-    "url": "https://kbench.com/?q=node/284225",
-    "publisher": "kbench.com",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "추미애 \"세계 최고 반도체엔 세계 최고 방류수…수질 점검 철저\"",
-    "description": "추미애 경기도지사가 16일 SK하이닉스와 삼성전자 반도체 공장의 방류수 수질을 세계 최고 수준으로 이끌겠다고 밝혔다. 추 지사는 자신의 페이스북에 글을 올려 취임 초기부터 양사 반도체 공장 방류수의 수질과 수량...",
-    "url": "https://www.mt.co.kr/policy/2026/12/16/2026121617390855616",
-    "publisher": "mt.co.kr",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "[금융 HOT 뉴스] 삼성운용 'KODEX 로봇액티브', 순자산 1조315억원 기록",
-    "description": "편입 기업에는 삼성전자와 LG전자, 레인보우로보틱스, 로보티즈, 현대모비스, 에스피지 등이 포함된다. 레인보우로보틱스는 휴머노이드와 협동로봇을 개발하고 로보티즈는 로봇용 액추에이터를 공급한다....",
-    "url": "http://www.bizwnews.com/news/articleView.html?idxno=155447",
-    "publisher": "bizwnews.com",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "FT \"러트닉, 삼성 지분 15% 요구…이 대통령 '격분'\"",
-    "description": "러트닉 장관이 언급한 삼성은 삼성전자인 것으로 보입니다. 이에 이 대통령은 격분해 방미 일정 취소까지 거론했다고 소식통들은 전했습니다. 상황을 파악한 트럼프 대통령은 러트닉 장관을 질책했으며, 미 행정부는...",
-    "url": "https://biz.sbs.co.kr/article_hub/20000353254?division=NAVER",
+    "title": "5천피 무너졌다가 또 간신히 회복…삼전닉스 반등",
+    "description": "삼성전자는 1.34% 올라 4 거래일 만에 상승했고, SK하이닉스는 1.82% 오른 117만 6천 원에 거래를 마쳤습니다. 두 종목 모두 하락 출발했지만 오전 중 반등했습니다. 코스닥은 1.08% 내린 732.52에 마감했습니다. [앵커]...",
+    "url": "https://biz.sbs.co.kr/article_hub/20000353256?division=NAVER",
     "publisher": "biz.sbs.co.kr",
     "pub_date": "2026-12-16"
    },
    {
-    "title": "매달 AI 구독료 내느니 집에 AI 서버…엔비디아도 삼성도 주목한 이 시장",
-    "description": "삼성전자가 AI 사용량 증가에 따른 개인용 AI 기기 시장의 성장 가능성에 주목하고 있다. 엔비디아와 애플 등 글로벌 빅테크도 클라우드에 의존하지 않고 대규모 AI 모델을 직접 구동할 수 있는 고성능 컴퓨터를...",
-    "url": "https://www.edaily.co.kr/News/Read?newsId=04483766645679176&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-    "publisher": "edaily.co.kr",
+    "title": "SK하이닉스·공동모금회 지원…청주 보훈가족 165가구에 백미 전달",
+    "description": "이번 지원은 보훈가족의 따뜻한 연말나기를 돕기 위해 SK하이닉스의 청주페이 현물 지정기탁과 사회복지공동모금회의 지원으로 마련됐다. 오 회장은 \"이번 지원이 보훈가족의 겨울나기에 작은 힘이 되길 바란다\"고...",
+    "url": "https://www.ccdailynews.com/news/articleView.html?idxno=2457084",
+    "publisher": "ccdailynews.com",
     "pub_date": "2026-12-16"
    },
    {
-    "title": "삼성전자, 美 주택 건설사 '메리티지 홈즈'에 2029년까지 가전 독점 공급",
-    "description": "삼성전자가 미국 대형 주택 건설사와 가전제품 독점 공급 계약을 체결하며 북미 기업 간 거래(B2B) 가전 시장 공략을 확대한다. 삼성전자는 미국 주택 건설사 '메리티지 홈즈(Meritage Homes)'가 건설하는 신규 주택에...",
-    "url": "http://www.kdfnews.com/news/articleView.html?idxno=192365",
-    "publisher": "kdfnews.com",
+    "title": "\"반도체보다 이것 챙겨라\"… 운용사가 꼽은 2027년 투자 전략",
+    "description": "김정수 미래에셋자산운용 주식운용부문 상무는 내년 메모리 반도체 공급 부족과 삼성전자·SK하이닉스의 영업이익이 올해보다 50% 이상 증가할 것으로 예상되는 점을 들어 반도체 업황을 긍정적으로 전망했다....",
+    "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003564",
+    "publisher": "it.chosun.com",
     "pub_date": "2026-12-16"
    },
    {
-    "title": "삼성전자 최광표 마스터·이석준 연구원, IEEE 펠로우 선정",
-    "description": "삼성전자가 세계 최고 권위를 가진 국제 전기전자공학회(IEEE)의 최고 등급 회원인 펠로우(석학회원) 2명을 배출했다. 삼성전자는 삼성리서치 기술표준연구팀 최광표 마스터와 삼성리서치아메리카(SRA) MPI(모바일...",
-    "url": "https://www.yna.co.kr/view/AKR20261216168100003?input=1195m",
-    "publisher": "yna.co.kr",
+    "title": "李-트럼프 18일 정상회담…골프 회동 없을 듯",
+    "description": "트럼프 행정부가 삼성전자, SK하이닉스 등 국내 반도체 기업에 미국 현지 메모리 공장 건설을 압박하는 가운데 두 정상 간 관련 언급이 나올 가능성도 있다. 관심을 모은 정상 간 ‘골프 회동’에 대해 청와대 관계자는...",
+    "url": "https://www.hankyung.com/article/2026121646621",
+    "publisher": "hankyung.com",
     "pub_date": "2026-12-16"
    },
    {
-    "title": "AI 투자 불안에도 메모리 수요 '견조'···마이크론 실적 '촉각'",
-    "description": "현대경제신문 강나연 기자 | 글로벌 인공지능(AI) 인프라 기업들의 자금조달 우려에도 삼성전자와 SK하이닉스가 장중 하락세를 딛고 상승 마감했다. 메모리 반도체 수출과 장기공급계약이 견조한 흐름을 보이는...",
-    "url": "http://www.finomy.com/news/articleView.html?idxno=270204",
-    "publisher": "finomy.com",
+    "title": "용수·전력·부지 매듭진 '호남반도체'…이젠 실행 속도전",
+    "description": "삼성전자와 SK하이닉스가 조성안 수립 단계에서 투자 의향을 거듭 분명히 했고 잠재적 확장 가능성까지 확보해 사업이 구상을 넘어 실행 국면에 들어섰다. 16일 뉴시스 취재를 종합하면 전날 국무회의에서 의결된...",
+    "url": "https://www.newsis.com/view/NISX20261216_0003910760",
+    "publisher": "newsis.com",
     "pub_date": "2026-12-16"
-   }
-  ],
-  "SK하이닉스": [
+   },
+   {
+    "title": "엇갈린 코스피·코스닥…하반기엔 코스닥만 오른 날 더 많았다",
+    "description": "상반기 증시 상승을 이끌었던 삼성전자와 SK하이닉스는 각각 178.57%, 307.07% 올랐으나 하반기 들어 48.59%, 56.42% 하락했다. 반면 코스닥 반도체 소재·부품·장비(소부장) 종목인 HPSP와 주성엔지니어링은 각각 23.33%, 27.46...",
+    "url": "https://www.etoday.co.kr/news/view/2661810",
+    "publisher": "etoday.co.kr",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "해운·필수소비재株 웃었다 [한경 프리미엄9 TODAY]",
+    "description": "김영민 토러스자산운용 대표는 삼성전자와 SK하이닉스의 내년 주주환원이 최대 400조원에 이를 것으로 전망했다. 자사주 매입과 배당 확대가 외국인 자금을 끌어들일 것으로 봤다. 해운·필수소비재株 웃었다 하반기...",
+    "url": "https://www.hankyung.com/article/2026121646541",
+    "publisher": "hankyung.com",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "“200만닉스 와도 본전 택도 없습니다”…레버리지 개미 ‘전원손실’",
+    "description": "NH투자·토스증권 투자자 수익률 분석 가격 2만원대서 5천원대 최근 6개월새 80% 떨어져 변동장에 ‘음의 복리’ 커져 주가 대비 낙폭 2배 넘어 거래량 줄며 괴리율 확대 삼성전자와 SK하이닉스가 각각 ‘30만전자’...",
+    "url": "https://www.mk.co.kr/article/12235953",
+    "publisher": "mk.co.kr",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "[국민투자상품 ETF의 추락] 국민투자상품 ETF의 추락…하반기에만 '142조...",
+    "description": "특히 삼성전자와 SK하이닉스 주가 상승에 베팅하는 삼성·미래에셋자산운용의 단일종목 레버리지 ETF 4개는 반년 만에 순자산이 15조원대에서 2조원대로 급감했다. 이들 상품은 모두 1조 클럽에서 이탈했다....",
+    "url": "https://www.ajunews.com/view/20261216143957380",
+    "publisher": "ajunews.com",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "하이닉스 자사주 매입 약발 끝…18일 日 금리인상도 추가 악재 [머니닥...",
+    "description": "인공지능(AI) 산업의 자금 조달 우려와 경기 침체 가능성이 맞물린 상황에서 SK하이닉스의 자사주 매입 효과마저 사라지면서 국내 증시의 하방 압력이 커지는 모양새다. 이번 주 금요일로 예정된 일본은행의 기준금리...",
+    "url": "https://www.mk.co.kr/article/12235951",
+    "publisher": "mk.co.kr",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "코스피, 장초반 우려 딛고 반등 성공하며 5000선 사수 마감",
+    "description": "다만 미국 측의 공식 입장이 발표되지 않은 데다, SK하이닉스의 자사주 매입 종료 이후 수급 공백에 대한 우려도 남아 있어 증시의 변동성이 여전히 남아있다는 관측도 제기된다. 업종별로는 전기·전자(1.66...",
+    "url": "https://www.todaykorea.co.kr/news/articleView.html?idxno=410481",
+    "publisher": "todaykorea.co.kr",
+    "pub_date": "2026-12-16"
+   },
    {
     "title": "D램 미세화 한계 앞…삼성·SK, 차세대 구조 경쟁",
     "description": "삼성전자와 SK하이닉스가 D램의 집적도를 높이기 위해 새로운 메모리 구조를 연구하고 있다. 삼성전자는 메모리 셀을 수직으로 쌓는 3차원(3D) D램을, SK하이닉스는 데이터 저장용 커패시터를 제거한 D램을 개발하고...",
@@ -1476,13 +1560,6 @@
     "pub_date": "2026-12-16"
    },
    {
-    "title": "'3배 수익률' 1등 ETF만 믿었는데…1억 넣은 개미들은 반토막 났다",
-    "description": "하지만 최근 편입 비중을 보면 삼성전자와 SK하이닉스, SK스퀘어, 삼성전기 등 상위 4개 기업이 전체의 90%에 가까운 비중을 차지한다. 사실상 투자금 1억원 중 약 9000만원이 이들 네 종목에 집중되는 구조다. 특히...",
-    "url": "https://www.etnews.com/20261216000421",
-    "publisher": "etnews.com",
-    "pub_date": "2026-12-16"
-   },
-   {
     "title": "삼전닉스 레버리지의 비극 … ETF 보유자 전원 손실",
     "description": "NH투자·토스증권 투자자 수익률 분석 가격 2만원대서 5천원대 최근 6개월새 80% 떨어져 변동장에 '음의 복리' 커져 주가 대비 낙폭 2배 넘어 거래량 줄며 괴리율 확대 삼성전자와 SK하이닉스가 각각 '30만전자'와...",
     "url": "https://www.mk.co.kr/article/12235920",
@@ -1490,91 +1567,98 @@
     "pub_date": "2026-12-16"
    },
    {
-    "title": "대기업 매출 36% 뛸 때 中企는 7% ‘찔끔’…더 커지는 K양극화",
-    "description": "한은 관계자는 “삼성전자와 SK하이닉스 등 반도체 기업의 매출이 크게 늘면서 대기업 전체의 매출 증가율을 끌어올렸다”며 “중소기업과의 격차가 확대된 것도 이런 영향이 크다”고 설명했다. 실제 3분기...",
-    "url": "https://www.sedaily.com/article/20127555?ref=naver",
-    "publisher": "sedaily.com",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "추미애 \"세 차례 행정지도한 삼전닉스 방류수 수질 적극 협조 뜻 밝혀.....",
-    "description": "사진=권영민 기자 추미애 경기도지사는 16일 세 차례에 걸쳐 행정지도(권고)를 통해 용인반도체클러스터의 방류수 수질 개선 대책 마련을 요구한 대해 SK하이닉스와 삼성전자가 \"적극 협조하겠다는 뜻 밝혔다\"고 전했다....",
-    "url": "https://www.gukjenews.com/news/articleView.html?idxno=3784208",
-    "publisher": "gukjenews.com",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "미래에셋자산운용, 은행권 대상 2027년 투자전략 세미나 개최",
-    "description": "김 상무는 메모리 공급 부족과 삼성전자·SK하이닉스의 내년 영업이익이 올해보다 50% 이상 증가할 것으로 예상되는 점 등을 근거로 반도체 업황을 긍정적으로 전망했다. 코스피도 밸류에이션상 저점권에 근접해...",
-    "url": "https://www.cnbizm.com/news/articleView.html?idxno=325073",
-    "publisher": "cnbizm.com",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "[위클리오늘] 코스피 장중 4860 밀렸다 5039 마감···기타법인 9244억·...",
-    "description": "기타법인 SK하이닉스 8728억 매수···삼성전자 1.46%·SK하이닉스 1.99% 상승 한국거래소 투자자별 매매동향에서 유가증권시장 순매수 1위는 기타법인(9244억원)이었다. 이 가운데 8728억원이 SK하이닉스 한 종목에...",
-    "url": "http://www.weeklytoday.com/news/articleView.html?idxno=805831",
-    "publisher": "weeklytoday.com",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "연이틀 ‘5000피’는 지켰지만···‘불안불안’ 코스피, 누가 사주나요",
-    "description": "삼성전자는 전 거래일 대비 1.34% 오른 17만4,000원, SK하이닉스는 1.82% 상승한 117만6,000원에 거래를 마쳤다. SK스퀘어(3.69%), LG에너지솔루션(3.16%), 삼성전기(4.07%) 등이 상승했다. 코스피가 소폭 오르긴 했지만 이틀...",
-    "url": "https://www.khan.co.kr/article/202612161740001",
-    "publisher": "khan.co.kr",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "이소영 중기장관 \"中企도 호남 반도체 산단 추진 준비 시작해야\"",
-    "description": "특히 삼성전자나 SK하이닉스 등의 대기업 공급망에 포함되지 못한 업체는 대기업과 협업 기회가 부족하다고 토로했다고 이 장관은 전했다. 그러면서 이들 기업을 위한 특별 보증, 융자, R&D 지원 등을 안내했으며 발주처가...",
-    "url": "https://www.yna.co.kr/view/AKR20261216144200030?input=1195m",
-    "publisher": "yna.co.kr",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "삼전닉스 중심 반도체 소부장…판로 확대가 과제 [기술 다시 공장(27)]",
-    "description": "국내 반도체 업계는 삼성전자와 SK하이닉스 두 회사를 중심으로 성장해왔습니다.다만 양사 간 공급망이 분리되면서 일부 소부장 기업의 경우 판로를 넓히는 데 제약이 있다는 지적도 나옵니다.머니투데이방송 특별기획...",
-    "url": "https://news.mtn.co.kr/article/2026121616111612537",
-    "publisher": "news.mtn.co.kr",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "아슬아슬 코스피…올 상승분 모두 반납한 나스닥",
-    "description": "코스피지수 반등을 이끈 건 삼성전자(1.3%), SK하이닉스(1.8%) 등 반도체주다. 외국인은 유가증권시장에서만 7877억원어치를 팔아 9거래일 연속 순매도했지만 기타법인이 9307억원, 기관이 2156억원어치를 사들이며...",
-    "url": "https://www.hankyung.com/article/2026121646121",
-    "publisher": "hankyung.com",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "삼전닉스 낸 법인세 41조 … 올 대기업 납부 57% 달해",
-    "description": "올해 3분기까지 국내 500대 기업이 낸 법인세 가운데 57%를 삼성전자와 SK하이닉스가 부담한 것으로 나타났다. 특정 기업에 대한 정부 세입 의존도가 지나치게 높아졌다는 지적이 나온다. 16일 기업데이터연구소...",
-    "url": "https://www.mk.co.kr/article/12235907",
-    "publisher": "mk.co.kr",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "코스피, 저가매수세 유입에 상승 마감...'오천피' 사수",
-    "description": "시가총액 상위 종목 중에서는 삼성전자(+1.34%), SK하이닉스(+1.82%), SK스퀘어(+3.69%), LG에너지솔루션(+3.16%), 삼성전기(+4.07%) 등이 모두 상승했다. 반면 삼성바이오로직스(-1.75%), 현대차(-1.12%), 셀트리온(-1.16%) 등은...",
-    "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612160143&t=NN",
-    "publisher": "wowtv.co.kr",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "한국 증시 흔드는 MSCI ETF 분배금",
-    "description": "ETF 내 현금 보유 비중은 3.93%로 SK하이닉스(22.19%)와 삼성전자(19.15%)에 이어 세 번째로 높았다. 지난달 말 보고서에서 현금이 3675억원(1.32%)이던 것을 감안하면 보름 사이 세 배 가까이 증가했다. EWY에 현금이 많이...",
-    "url": "https://www.hankyung.com/article/2026121646111",
-    "publisher": "hankyung.com",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "외국인, 이틀간 삼전닉스 2.5조 팔고 반도체 ETF는 샀다",
-    "description": "14∼15일 반도체 투톱 2.5조 순매도…코스피 이틀간 1.07%↓ 하이닉스 레버리지·반도체 장비 ETF는 순매수…\"저가 매수·차익거래 가능성\" 삼성전자·SK하이닉스 외국인 투자자가 이틀 동안 삼성전자와 SK하이닉스...",
-    "url": "https://www.tjb.co.kr/news05/bodo/view/id/107349",
-    "publisher": "tjb.co.kr",
+    "title": "'3배 수익률' 1등 ETF만 믿었는데…1억 넣은 개미들은 반토막 났다",
+    "description": "하지만 최근 편입 비중을 보면 삼성전자와 SK하이닉스, SK스퀘어, 삼성전기 등 상위 4개 기업이 전체의 90%에 가까운 비중을 차지한다. 사실상 투자금 1억원 중 약 9000만원이 이들 네 종목에 집중되는 구조다. 특히...",
+    "url": "https://www.etnews.com/20261216000421",
+    "publisher": "etnews.com",
     "pub_date": "2026-12-16"
    }
   ],
   "대규모 투자": [
+   {
+    "title": "[마켓인]포스코, 연초 회사채로 최대 7000억 조달한다",
+    "description": "연초 기관투자자들의 자금 집행이 본격화하는 시기에 맞춰 대규모 자금조달에 나서는 것으로 풀이된다. 포스코센터. (사진=연합뉴스) 16일 투자은행(IB) 업계에 따르면 포스코는 내달 중순 공모 회사채 발행을 위한...",
+    "url": "https://www.edaily.co.kr/News/Read?newsId=04565766645679176&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+    "publisher": "edaily.co.kr",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "롯데 이어 현대카드도 뚫렸다...카드업계 '보안 사각지대' 재점검 시급",
+    "description": "지난해 롯데카드 대규모 개인정보 유출 사태의 여파가 가시기도 전에 현대카드에서도 가맹점주 80만명의... 롯데카드는 해당 사태에 대한 대응으로 향후 5년간 총 1100억 원 규모의 정보보호 투자를 단행하며, 주요 집행...",
+    "url": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196404",
+    "publisher": "wikileaks-kr.org",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "'친환경 물류'에 경제적 가치 더한다…쿠팡풀필먼트서비스, 탄소자산 관...",
+    "description": "친환경 설비와 기술에 대한 투자를 지속할 수 있는 경제적 유인도 마련할 수 있다. 특히 대규모 물류 인프라를 운영하는 CFS의 경우 물류센터 에너지 사용 효율화와 설비 개선, 자원순환 등 다양한 영역에서 온실가스 감축...",
+    "url": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196392",
+    "publisher": "wikileaks-kr.org",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "AI 전력 특수에 앞다퉈 공장 짓는 K-전력기기…증설 경쟁↑",
+    "description": "com 미국 테네시주 멤피스에 있는 효성중공업 초고압변압기 공장 전경 [사진=효성중공업] 국내 전력기기 업체들이 대규모 설비투자에 적극적으로 나서고 있다. 인공지능(AI) 데이터센터 건설과 노후 전력망 교체...",
+    "url": "https://www.ajunews.com/view/20261216151834591",
+    "publisher": "ajunews.com",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "하이닉스 자사주 매입 약발 끝…18일 日 금리인상도 추가 악재 [머니닥...",
+    "description": "특히 외국인 매도세가 이어지는 상황에서 대규모 자사주 매입은 수급 측면의 완충 장치로 작용했다. 하지만... 인공지능(AI) 산업의 막대한 투자 규모를 둘러싼 자금 조달 우려가 커지는 가운데 경기 침체 가능성까지...",
+    "url": "https://www.mk.co.kr/article/12235951",
+    "publisher": "mk.co.kr",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "[EZ 클릭] 포스코 차기 회장은 누구?…장인화 연임·경영진 재편 여부 '...",
+    "description": "특히 철강과 이차전지 소재, 에너지사업에서 대규모 투자가 진행 중인 만큼 향후 주요 보직에 어떤 인물이 배치될지도 관심사다. 장 회장의 경영 성과를 살펴볼 수 있는 지표로는 최근 실적 개선이 있다....",
+    "url": "https://www.ezyeconomy.com/news/articleView.html?idxno=242943",
+    "publisher": "ezyeconomy.com",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "민주당 경북도당, 제3차 고속도로 건설계획 경북 노선 반영... '환영'",
+    "description": "도당 측은 이번 계획에 포함된 경북·대구권 핵심 고속도로 사업이 총 9조 원을 웃도는 대규모... 확충이 실제 기업 투자 유치와 양질의 일자리 창출, 지역경제 활성화로 이어질 수 있도록 최선을 다하겠다\"고 밝혔다.",
+    "url": "https://www.eroun.net/news/articleView.html?idxno=99294",
+    "publisher": "eroun.net",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "DB하이텍, 압구정 AI 데이터센터 부지 펀드 통해 매입",
+    "description": "집합투자기구로 변경했다고 밝혔다. 새 매수인은 한국투자리얼에셋운용이 운용하는... 이곳에 계획한 시설은 대규모 AI 모델을 학습시키는 데이터센터가 아니라, 이미 학습된 모델을 이용해 요청을 실시간으로...",
+    "url": "https://www.newspim.com/news/view/20261216001153",
+    "publisher": "newspim.com",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "네이버, 12조 AI 인프라 사업 첫발…GPU 공급 본계약 체결",
+    "description": "글로벌 자산운용사 브룩필드의 자본과 엔비디아의 그래픽처리장치(GPU)를 기반으로 대규모 연산 인프라를... 16일 네이버에 따르면 네이버클라우드는 이날 브룩필드의 투자목적회사가 출자한 그린인프라와 GPU 기반...",
+    "url": "https://www.newspim.com/news/view/20261216001150",
+    "publisher": "newspim.com",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "카메라 넘어 AI 기판으로…LG이노텍 3조 승부수",
+    "description": "LG이노텍이 인공지능(AI) 서버용 차세대 반도체 기판에 창사 이래 최대 규모인 3조원을 투자합니다. 카메라... 후발주자인 LG이노텍은 이 빈틈을 노려 선제적인 대규모 생산능력 확보에 나선 겁니다. 글로벌 빅테크들과...",
+    "url": "https://www.sentv.co.kr/article/view/sentv202612160077",
+    "publisher": "sentv.co.kr",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "금값·은값 다 떨어지는데…전 세계 돈 몰리는 '자산 피난처'",
+    "description": "투자금을 충당하기 위해 빅테크마저 대규모 장기 회사채 발행에 나서고 있다. 고수익을 좇는 자금이 빅테크 주식과 장기채를 대거 사들여 미국 자본시장으로 흘러 들어온다는 분석이 나온다. ◇실질금리 높은 달러...",
+    "url": "https://www.hankyung.com/article/2026121646021",
+    "publisher": "hankyung.com",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "경실련 \"기업 책임 없는 시장, 공정경쟁도 없다\"…경제·경영 전문가 10...",
+    "description": "기업의 불공정 행위와 대규모 소비자 피해가 반복되는 가운데 경제·경영 전문가 100명이 집단소송법의... 소비자 피해를 외면하는 기업이 비용 절감과 가격 경쟁에서 유리한 위치를 차지한다면 안전과 품질에 투자하는...",
+    "url": "https://www.ngonews.kr/news/articleView.html?idxno=246215",
+    "publisher": "ngonews.kr",
+    "pub_date": "2026-12-16"
+   },
    {
     "title": "GTX-C 남부 연장, 철도는 광역화하는데 재정은 지방 몫…국가 책임론 부...",
     "description": "이날 조용호 오산시장을 비롯한 참석자들은 행정안전부 투자심사와 국토교통부 사업 승인 등 후속 절차를... 지방정부 입장에서는 철도 연장을 통해 기대되는 교통 개선 효과만으로 대규모 재정 투입을 결정하기 어렵다....",
@@ -1583,17 +1667,17 @@
     "pub_date": "2026-12-16"
    },
    {
-    "title": "이세리 서해구의원 \"'스타필드 역 없는 스타필드' 현실화 우려…청라 종...",
-    "description": "그는 \"우수 인재의 출퇴근이 어렵고 외부 방문객의 접근성이 떨어지는 도시에서 적극적인 기업 유치와 투자... 무엇보다 대규모 유동 인구를 유발할 스타필드 청라의 개장 예정 시점과 인근 7호선 추가 역사의 개통 예상...",
-    "url": "https://www.joongdo.co.kr/web/view.php?key=20261216010005843",
-    "publisher": "joongdo.co.kr",
-    "pub_date": "2026-12-16"
-   },
-   {
     "title": "LG이노텍, 반도체 기판 생산 국내외 3조 투자...구미경제 청신호",
     "description": "▲ LG이노텍 구미 4공장 전경 LG이노텍이 2030년까지 국내외 반도체 기판 생산시설에 3조 원 규모 대규모 투자계획을 밝혀 고수익·고부가 사업' 에 속도를 내고있다. 이번 LG이노텍의 공시된 자금은 국내와 해외로...",
     "url": "https://www.dkilbo.com/news/articleView.html?idxno=564771",
     "publisher": "dkilbo.com",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "이세리 서해구의원 \"'스타필드 역 없는 스타필드' 현실화 우려…청라 종...",
+    "description": "그는 \"우수 인재의 출퇴근이 어렵고 외부 방문객의 접근성이 떨어지는 도시에서 적극적인 기업 유치와 투자... 무엇보다 대규모 유동 인구를 유발할 스타필드 청라의 개장 예정 시점과 인근 7호선 추가 역사의 개통 예상...",
+    "url": "https://www.joongdo.co.kr/web/view.php?key=20261216010005843",
+    "publisher": "joongdo.co.kr",
     "pub_date": "2026-12-16"
    },
    {
@@ -1629,90 +1713,6 @@
     "description": "강남구는 대규모 이주 수요가 전월세 시장에 미치는 영향을 줄이기 위해 통상 4~5개월인 이주 기간을... 매도 동기별로는 펀드 만기에 따른 투자금 회수가 49%로 가장 많았고, 기업 사옥 유동화가 41%를 차지했다....",
     "url": "https://www.ajunews.com/view/20261216174354259",
     "publisher": "ajunews.com",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "매달 AI 구독료 내느니 집에 AI 서버…엔비디아도 삼성도 주목한 이 시장",
-    "description": "최 상무는 과거 메모리 산업에서는 대규모 투자를 통해 생산원가를 낮추고 제품을 빠르게 공급하는 것이 중요했다면 AI 시대에는 다양한 요소 기술을 확보하고 고객의 요구에 맞춰 최적으로 조합하는 역량이...",
-    "url": "https://www.edaily.co.kr/News/Read?newsId=04483766645679176&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-    "publisher": "edaily.co.kr",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "내년도 첩첩산중… 카드업계, 끝나지 않는 '혹한기'",
-    "description": "전체 순익 증가분에 신한카드의 사옥 매각 차익 등 대규모 일회성 요인이 반영된 영향이 컸다는 분석이... 설비투자 확대 등으로 양호할 것으로 보이지만 실질 소비 회복까지 연결되는 데는 불확실성이 있다\"고 평가했다....",
-    "url": "https://www.sisaweek.com/news/articleView.html?idxno=239585",
-    "publisher": "sisaweek.com",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "[뉴 롯데③] '현장형 리더' 신유열, 1.5조 실탄 업고 세계 누빈다",
-    "description": "2023년 말 롯데바이오로직스 경영에 참여한 그는 그룹의 1조5000억원 가까운 투자를 바탕으로... 롯데바이오로직스는 시러큐스가 임상 물량과 ADC를, 송도가 대규모 상업생산을 맡는 '듀얼 사이트' 체제를 강점으로...",
-    "url": "https://www.insightkorea.co.kr/news/articleView.html?idxno=261539",
-    "publisher": "insightkorea.co.kr",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "엔키화이트햇 주가 12% 급락…SV인베스트먼트 635억 회수, 남은 지분은?",
-    "description": "엔키화이트햇 주가 급락과 맞물려 기존 투자자의 대규모 투자금 회수와 잔여 지분에 관심이 쏠린다. 16일 한국거래소 시세에 따르면 엔키화이트햇은 전 거래일보다 9100원(12.33%) 하락한 6만4700원에 정규장 거래를...",
-    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16302346",
-    "publisher": "topstarnews.net",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "증시 반등에도 백화점株 주춤···내년 소비 회복 '관건'",
-    "description": "상반기 대규모 성과급 지급에 이어 하반기 신규 투자 확대에 따른 고용 및 임금 개선이 소비 회복을 뒷받침할 수 있다는 분석이다. 한화투자증권은 국내 반도체 기업 2개사가 새롭게 창출할 성과급과 배당 규모를 80조...",
-    "url": "http://www.finomy.com/news/articleView.html?idxno=270209",
-    "publisher": "finomy.com",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "[위클리오늘] 포항시 오늘(12. 16)",
-    "description": "포항시의 도시기반 경쟁력은 활발한 기업 투자 유치와 산업 인프라 확충에서 나온다. 민선9기 출범 이후... 시는 ▲대규모 AI 핵심 인프라 구축 ▲지역 주력산업 AX 대전환 ▲전주기 AI 핵심인재 양성 ▲AI 스타트업...",
-    "url": "http://www.weeklytoday.com/news/articleView.html?idxno=805787",
-    "publisher": "weeklytoday.com",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "산은, KDB생명 1조 수혈…IBK연금과 합병 급물살 타나",
-    "description": "규모의 대규모 유상증자를 재추진한다. 이번 자본확충을 발판 삼아 IBK기업은행 자회사인... 이번 증자는 지난달 한국투자금융지주와의 매각 협상 결렬 이후 검토해 온 대안을 실행하기 위한 사전 조치로, 앞선...",
-    "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=330252",
-    "publisher": "pointdaily.co.kr",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "포근한 겨울날씨...주가에는 독 됐다 [B급기자의 B급리포트]",
-    "description": "12월 15일 종합부동산세 납부기한을 앞두고 대규모 현금을 마련해야 하는 고액자산가들의 소비 여력이 일시적으로 위축됐다고 한화투자증권은 분석했다. 여기에 롯데쇼핑의 경우 롯데백화점과 롯데하이마트...",
-    "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612160070&t=NN",
-    "publisher": "wowtv.co.kr",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "삼성화재, '삼전 쇼크'로 가용자본 줄었지만…이익잉여금 불어난 까닭은",
-    "description": "삼성화재 측은 \"시장 가격이 변동한 것이 보유 자산의 평가손익에 반영된 영향\"이라며 \"이 기간 대규모... 보험영업에서 발생한 이익은 투자손익 등과 함께 당기순이익에 반영된다. 이 가운데 배당 등으로 유출되지...",
-    "url": "https://www.bloter.net/news/articleView.html?idxno=681529",
-    "publisher": "bloter.net",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "이소영 중기장관 \"中企도 호남 반도체 산단 추진 준비 시작해야\"",
-    "description": "또 \"서남권 반도체 분야에 대규모 투자를 계획하는 일부 중소·중견기업에서 용수·전력 인프라 확보 방안과 직원 정주 여건 논의가 대기업 위주로만 진행되고 있다는 문제를 제기했다\"며 \"대기업 중심의 인프라 논의와...",
-    "url": "https://www.yna.co.kr/view/AKR20261216144200030?input=1195m",
-    "publisher": "yna.co.kr",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "파주 농업기술센터 40년 만의 이전…'미래농업 도약' 기대 속 재정·접근...",
-    "description": "상대적으로 개발과 기반시설 투자가 부족했던 북부지역에 새로운 공공 거점이 들어서면 지역경제 활성화와... 그러나 대규모 사업인 만큼 넘어야 할 과제도 적지 않다. 우선 약 1천억 원으로 추산되는 사업비를 어떻게...",
-    "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1339561",
-    "publisher": "incheonilbo.com",
-    "pub_date": "2026-12-16"
-   },
-   {
-    "title": "[CEO리더십] 8. 헥터 비자레알 한국지엠 사장",
-    "description": "한국지엠을 GM의 핵심 소형 스포츠유틸리티차량(SUV) 수출기지로 안착시키고 대규모 추가 투자 계획을 이끌어냈다. 하지만 어두운 면도 없지 않다. 국내 판매량은 취임 이후 지속적으로 감소하고 있다. 생산 경쟁력과...",
-    "url": "http://www.paxetv.com/news/articleView.html?idxno=289623",
-    "publisher": "paxetv.com",
     "pub_date": "2026-12-16"
    }
   ],
@@ -1965,17 +1965,17 @@
     "pub_date": "2026-12-16"
    },
    {
-    "title": "'금리인상' 11월 금통위원 \"실물경제 견조 상황 물가 상방 위험에 우선...",
-    "description": "내년 소비자물가 상승률 전망치는 2.3%에서 2.4%로 상향했다. 올해 소비자물가 상승률 전망치는 2.7%를 유지했다. \"반도체 수출 등 호조…추가 인상은 내수회복 여부 등 확인해야\" 앞서 경제전망에 대한 동향 보고 회의에서...",
-    "url": "https://www.fntimes.com/html/view.php?ud=202612161425315804179ad43907_18",
-    "publisher": "fntimes.com",
-    "pub_date": "2026-12-16"
-   },
-   {
     "title": "[아주사설│기본·원칙·상식] 호황이 부른 긴축, 서민은 이중고",
     "description": "신현송 한국은행 총재는 전날 소비자물가 상승률이 상당 기간 목표인 2%를 웃돌 것으로 내다봤다. 중동 전쟁 이후 오른 원가가 판매가격에 반영되고 내년에는 수요 측 압력까지 더해질 수 있다는 판단이다. 신 총재는...",
     "url": "https://www.ajunews.com/view/20261216142348281",
     "publisher": "ajunews.com",
+    "pub_date": "2026-12-16"
+   },
+   {
+    "title": "'금리인상' 11월 금통위원 \"실물경제 견조 상황 물가 상방 위험에 우선...",
+    "description": "내년 소비자물가 상승률 전망치는 2.3%에서 2.4%로 상향했다. 올해 소비자물가 상승률 전망치는 2.7%를 유지했다. \"반도체 수출 등 호조…추가 인상은 내수회복 여부 등 확인해야\" 앞서 경제전망에 대한 동향 보고 회의에서...",
+    "url": "https://www.fntimes.com/html/view.php?ud=202612161425315804179ad43907_18",
+    "publisher": "fntimes.com",
     "pub_date": "2026-12-16"
    },
    {
@@ -2002,6 +2002,14 @@
   ]
  },
  "dart": [
+  {
+   "corp_name": "롯데관광개발",
+   "corp_cls": "Y",
+   "report_nm": "[기재정정]타법인주식및출자증권취득결정              ",
+   "rcept_dt": "20261216",
+   "rcept_no": "20261216801923",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801923"
+  },
   {
    "corp_name": "HD현대마린솔루션",
    "corp_cls": "Y",
