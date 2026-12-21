@@ -1,5 +1,5 @@
 {
- "generated_at_kst": "2026-12-22 01:16:51",
+ "generated_at_kst": "2026-12-22 01:22:00",
  "kst_date": "2026-12-22",
  "prev_date": "2026-12-21",
  "window": [
@@ -9,7 +9,7 @@
  "source": "naverapihub.apigw.ntruss.com + opendart.fss.or.kr via GitHub Actions",
  "counts": {
   "articles": 280,
-  "filings": 0
+  "filings": 38
  },
  "naver": {
   "코스피 마감": [
@@ -49,16 +49,16 @@
     "pub_date": "2026-12-22"
    },
    {
-    "title": "[심층분석] 외국인 순매도 완화·코스닥 순환매 점화…수급으로 본 폐장...",
-    "description": "증권가 안팎에서는 성탄절 연휴를 앞두고 해외 기관투자자들의 북클로징(회계연도 장부 마감)이 진행되며 거래가 얇아지는 시기인 만큼 수급이 몰리는 업종을 선별해 접근할 필요가 있다는 분석이 나온다. 코스피 12개월...",
-    "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98404",
+    "title": "[증시 프리즘] 연말 '널뛰기 장세' 가를 3대 변수와 체크포인트",
+    "description": "해외 기관투자자들이 북클로징(회계연도 장부 마감)에 들어가 거래 자체가 얇아진 상황에서 개인의 세금... 연말 장세는 지수의 급등락에 일희일비하기보다 코스피 12개월 선행 주가순자산비율(PBR)이 1배를 밑도는 저평가...",
+    "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98403",
     "publisher": "thefairnews.co.kr",
     "pub_date": "2026-12-22"
    },
    {
-    "title": "[증시 프리즘] 연말 '널뛰기 장세' 가를 3대 변수와 체크포인트",
-    "description": "해외 기관투자자들이 북클로징(회계연도 장부 마감)에 들어가 거래 자체가 얇아진 상황에서 개인의 세금... 연말 장세는 지수의 급등락에 일희일비하기보다 코스피 12개월 선행 주가순자산비율(PBR)이 1배를 밑도는 저평가...",
-    "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98403",
+    "title": "[심층분석] 외국인 순매도 완화·코스닥 순환매 점화…수급으로 본 폐장...",
+    "description": "증권가 안팎에서는 성탄절 연휴를 앞두고 해외 기관투자자들의 북클로징(회계연도 장부 마감)이 진행되며 거래가 얇아지는 시기인 만큼 수급이 몰리는 업종을 선별해 접근할 필요가 있다는 분석이 나온다. 코스피 12개월...",
+    "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98404",
     "publisher": "thefairnews.co.kr",
     "pub_date": "2026-12-22"
    },
@@ -112,17 +112,17 @@
     "pub_date": "2026-12-21"
    },
    {
-    "title": "[주식마감] 비대면 진료 정식 시행 소식에 마크로젠 상한가... 큐리옥스...",
-    "description": "장을 마감한 가운데 투자자들의 관심이 뜨겁다. 이날 코스피에선 일양약품우, 온타이드, 신풍이 상한가에 이름을 올렸다. 일양약품우는 전 거래일 대비 29.97%(1870원) 오른 8110원에 거래를 마쳤다. 이는 일양약품의...",
-    "url": "https://www.ggilbo.com/news/articleView.html?idxno=1200905",
-    "publisher": "ggilbo.com",
-    "pub_date": "2026-12-21"
-   },
-   {
     "title": "반도체 수출 급증에 원화 강세…환율 사흘째 내려 1332.4원",
     "description": "이날 코스피는 반도체주와 자동차주 등의 강세에 힘입어 2.72% 오른 5290.34에 마감했다. 코스닥 지수도 1.64% 상승한 759.19를 기록했다. 다만 외국인은 유가증권시장에서 4210억원어치를 순매도하며 12거래일 연속...",
     "url": "https://www.betanews.net/article/view/beta202612210149",
     "publisher": "betanews.net",
+    "pub_date": "2026-12-21"
+   },
+   {
+    "title": "[주식마감] 비대면 진료 정식 시행 소식에 마크로젠 상한가... 큐리옥스...",
+    "description": "장을 마감한 가운데 투자자들의 관심이 뜨겁다. 이날 코스피에선 일양약품우, 온타이드, 신풍이 상한가에 이름을 올렸다. 일양약품우는 전 거래일 대비 29.97%(1870원) 오른 8110원에 거래를 마쳤다. 이는 일양약품의...",
+    "url": "https://www.ggilbo.com/news/articleView.html?idxno=1200905",
+    "publisher": "ggilbo.com",
     "pub_date": "2026-12-21"
    },
    {
@@ -156,17 +156,17 @@
   ],
   "원달러 환율": [
    {
-    "title": "\"하락 과정에서의 반등일 뿐\"…김영익, 연말 증시 상승에 신중론",
-    "description": "환율에 있어서는 \"이번 주는 달러 인덱스 상승, 원화가치 하락이라는 모습이 나타났다\"며 \"원·달러 환율을 결정하는 달러 인덱스, 엔·달러, 위안·달러 경상수지 한미 금리차로 계산해보면 현재 환율은 조금 낮다\"고...",
-    "url": "https://www.newsis.com/view/NISX20261221_0003916808",
-    "publisher": "newsis.com",
-    "pub_date": "2026-12-22"
-   },
-   {
     "title": "[증시 프리즘] 연말 '널뛰기 장세' 가를 3대 변수와 체크포인트",
     "description": "미국 개인소비지출(PCE) 물가 지표 발표를 앞둔 데다 일본은행(BOJ)이 정책금리를 1.5%로 인상하는 등 글로벌 긴축 기조가 다시 고개를 들면서 국내 국고채 금리와 원·달러 환율 흐름이 증시 상단을 누를 수 있다. 여기에...",
     "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98403",
     "publisher": "thefairnews.co.kr",
+    "pub_date": "2026-12-22"
+   },
+   {
+    "title": "\"하락 과정에서의 반등일 뿐\"…김영익, 연말 증시 상승에 신중론",
+    "description": "환율에 있어서는 \"이번 주는 달러 인덱스 상승, 원화가치 하락이라는 모습이 나타났다\"며 \"원·달러 환율을 결정하는 달러 인덱스, 엔·달러, 위안·달러 경상수지 한미 금리차로 계산해보면 현재 환율은 조금 낮다\"고...",
+    "url": "https://www.newsis.com/view/NISX20261221_0003916808",
+    "publisher": "newsis.com",
     "pub_date": "2026-12-22"
    },
    {
@@ -233,13 +233,6 @@
     "pub_date": "2026-12-21"
    },
    {
-    "title": "金 투자의 본질은 분산… 가격보다 비중 고민이 먼저 [금융 오디세이]",
-    "description": "국제 금값이 10% 올랐더라도 같은 기간 원·달러 환율이 10% 떨어졌다면 원화로 환산한 금값은 오히려 1% 하락한다. 국제 금값의 방향성만으로 국내 투자수익률을 판단하기 어렵다는 설명이다. 금 투자에 나서기로 했다면...",
-    "url": "https://www.fnnews.com/news/202612211817323658",
-    "publisher": "fnnews.com",
-    "pub_date": "2026-12-21"
-   },
-   {
     "title": "코스피, 2.7% 상승한 5,290 마감…삼전 4%, 현대차 15%↑",
     "description": "화이트페이퍼, WHITEPAPER21일 서울 중구 하나은행 딜링룸 현황판에 원/달러 환율과 코스피 지수, 코스닥 지수가 표시돼 있다. (사진=연합뉴스) 코스피 지수가 반도체와 비반도체 업종의 고른 강세와 기관...",
     "url": "http://www.whitepaper.co.kr/news/articleView.html?idxno=269948",
@@ -247,10 +240,10 @@
     "pub_date": "2026-12-21"
    },
    {
-    "title": "['클릭' 증시] 걷고 판단하는 '아틀라스'...LLM 넘어 피지컬 AI 시대 연다",
-    "description": "서울 외환시장에서 원·달러 환율은 오후 3시 30분 기준 전 거래일보다 11.9원 내린 1333.1원에 거래됐다. 증시는 주말 사이 미국 기술주 강세의 영향으로 상승 출발했다. 외국인 매도 폭이 줄어든 가운데 피지컬 AI와...",
-    "url": "http://www.00news.co.kr/news/articleView.html?idxno=109009",
-    "publisher": "00news.co.kr",
+    "title": "金 투자의 본질은 분산… 가격보다 비중 고민이 먼저 [금융 오디세이]",
+    "description": "국제 금값이 10% 올랐더라도 같은 기간 원·달러 환율이 10% 떨어졌다면 원화로 환산한 금값은 오히려 1% 하락한다. 국제 금값의 방향성만으로 국내 투자수익률을 판단하기 어렵다는 설명이다. 금 투자에 나서기로 했다면...",
+    "url": "https://www.fnnews.com/news/202612211817323658",
+    "publisher": "fnnews.com",
     "pub_date": "2026-12-21"
    },
    {
@@ -261,6 +254,13 @@
     "pub_date": "2026-12-21"
    },
    {
+    "title": "['클릭' 증시] 걷고 판단하는 '아틀라스'...LLM 넘어 피지컬 AI 시대 연다",
+    "description": "서울 외환시장에서 원·달러 환율은 오후 3시 30분 기준 전 거래일보다 11.9원 내린 1333.1원에 거래됐다. 증시는 주말 사이 미국 기술주 강세의 영향으로 상승 출발했다. 외국인 매도 폭이 줄어든 가운데 피지컬 AI와...",
+    "url": "http://www.00news.co.kr/news/articleView.html?idxno=109009",
+    "publisher": "00news.co.kr",
+    "pub_date": "2026-12-21"
+   },
+   {
     "title": "[오늘의 원화] 달러-원 1,332.4원…1,350원 선 아래로",
     "description": "원·달러 환율이 전 거래일보다 5.7원 내린 1,332.4원에 마감하며 1,350원 선을 밑돌았다. 12월 21일 서울 외환시장에서 원·달러 환율은 오후 3시 30분 종가 기준 전 거래일보다 5.7원 내린 1,332.4원을 기록했다....",
     "url": "https://www.tokenpost.kr/news/insights/458007",
@@ -268,17 +268,17 @@
     "pub_date": "2026-12-21"
    },
    {
-    "title": "현대차 15% 폭등…코스피 5300선 턱밑까지 '껑충'",
-    "description": "달러-원 환율은 5원 70전 내린 1332원 40전에 주간거래를 마쳤습니다. 지난주 1360원에 육박했던 환율은 5 거래일 만에 1330원대로 내려왔는데요. 연말 수출 기업의 달러 매도가 계속되면서 3 거래일째 하락세를...",
-    "url": "https://biz.sbs.co.kr/article_hub/20000354174?division=NAVER",
-    "publisher": "biz.sbs.co.kr",
-    "pub_date": "2026-12-21"
-   },
-   {
     "title": "SC제일은행, 코스피 6000선 근접 땐 국내 주식 비중 조절 권고",
     "description": "원·달러 환율은 대규모 경상수지 흑자와 수출기업의 외화자금 국내 유입에 힘입어 12개월 뒤 1270원까지 하락할 것으로 내다봤다. 한편 SC제일은행은 내년 글로벌 자산배분 전략으로 주식에 대한 비중확대 의견을...",
     "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=907581",
     "publisher": "newsworks.co.kr",
+    "pub_date": "2026-12-21"
+   },
+   {
+    "title": "현대차 15% 폭등…코스피 5300선 턱밑까지 '껑충'",
+    "description": "달러-원 환율은 5원 70전 내린 1332원 40전에 주간거래를 마쳤습니다. 지난주 1360원에 육박했던 환율은 5 거래일 만에 1330원대로 내려왔는데요. 연말 수출 기업의 달러 매도가 계속되면서 3 거래일째 하락세를...",
+    "url": "https://biz.sbs.co.kr/article_hub/20000354174?division=NAVER",
+    "publisher": "biz.sbs.co.kr",
     "pub_date": "2026-12-21"
    },
    {
@@ -326,16 +326,16 @@
     "pub_date": "2026-12-22"
    },
    {
-    "title": "5대은행 자영업자 대출 연체액 2조3000억원 육박",
-    "description": "한국은행은 지난 6월 금융안정보고서에서 부동산임대업 자영업자의 18.7%는 임대 소득이 이자의 1.5배에 못 미친다고 분석했다. 한은은 ‘상업용 부동산 경기 부진이 지속될 경우 관련 대출의 부실이 확대될...",
-    "url": "https://www.chosun.com/economy/stock-finance/2026/12/22/ED47K4A4IVAYHOUKPWRRYMMWY4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+    "title": "“한은 지방이전 신중”… 정부, 한달전 사실상 반대",
+    "description": "정부, 한은 이익금 서민 지원 추진에 한은 난색 표하자 이전 대상 찍혔나 정부의 23일 2차 공공기관 지방 이전 계획에 한국은행이 포함된다는 방침이 알려져 공방이 이는 가운데 정부가 한은 이익금 중 일부를 서민 금융...",
+    "url": "https://www.chosun.com/economy/economy_general/2026/12/22/ALIQ7FZQVRGEXL63J4GIJH5YLY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
     "publisher": "chosun.com",
     "pub_date": "2026-12-22"
    },
    {
-    "title": "“한은 지방이전 신중”… 정부, 한달전 사실상 반대",
-    "description": "정부, 한은 이익금 서민 지원 추진에 한은 난색 표하자 이전 대상 찍혔나 정부의 23일 2차 공공기관 지방 이전 계획에 한국은행이 포함된다는 방침이 알려져 공방이 이는 가운데 정부가 한은 이익금 중 일부를 서민 금융...",
-    "url": "https://www.chosun.com/economy/economy_general/2026/12/22/ALIQ7FZQVRGEXL63J4GIJH5YLY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+    "title": "5대은행 자영업자 대출 연체액 2조3000억원 육박",
+    "description": "한국은행은 지난 6월 금융안정보고서에서 부동산임대업 자영업자의 18.7%는 임대 소득이 이자의 1.5배에 못 미친다고 분석했다. 한은은 ‘상업용 부동산 경기 부진이 지속될 경우 관련 대출의 부실이 확대될...",
+    "url": "https://www.chosun.com/economy/stock-finance/2026/12/22/ED47K4A4IVAYHOUKPWRRYMMWY4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
     "publisher": "chosun.com",
     "pub_date": "2026-12-22"
    },
@@ -389,9 +389,16 @@
     "pub_date": "2026-12-22"
    },
    {
-    "title": "우 지사 \"강원도 전체 유치로 봐야\"",
-    "description": "한국은행 등 이전 대상 기관 노조의 반발에 대해서는 노무현 정부 시절 1차 이전 당시에도 여러 노조가 연합해 지금보다 큰 규모로 시위를 벌였으나, 결과적으로 원주·나주·김천 등 혁신도시가 도움을 받았고 직원들도...",
-    "url": "https://www.kado.net/news/articleView.html?idxno=2093003",
+    "title": "[노트북을 열며] 독선의 비용은 복리처럼 불어난다",
+    "description": "한국은행 이전 추진도 그렇다. 4000억원 넘게 들여 청사 공사를 마친 지 겨우 3년이다. 다시 1조원 안팎의 이전 비용이 거론된다. 총재조차 여러 경로로 이전 추진을 확인해야 했다고 한다. 취지가 정당하더라도 숙의의...",
+    "url": "https://www.joongang.co.kr/article/25489600",
+    "publisher": "joongang.co.kr",
+    "pub_date": "2026-12-22"
+   },
+   {
+    "title": "청와대 '공공기관 이전·민생현안' 국정 역량 총집중",
+    "description": "아울러 최근 이전설에 반발하고 있는 한국은행을 향한 비판 입장도 내놨다. 이 관계자는 한국은행 이전 여부를 전제로 답변하기 어렵다고 선을 그으면서도 \"한국은행이 어떤 경로로 이전 정보를 얻었는지는 모르겠지만...",
+    "url": "https://www.kado.net/news/articleView.html?idxno=2092990",
     "publisher": "kado.net",
     "pub_date": "2026-12-22"
    },
@@ -403,17 +410,10 @@
     "pub_date": "2026-12-22"
    },
    {
-    "title": "청와대 '공공기관 이전·민생현안' 국정 역량 총집중",
-    "description": "아울러 최근 이전설에 반발하고 있는 한국은행을 향한 비판 입장도 내놨다. 이 관계자는 한국은행 이전 여부를 전제로 답변하기 어렵다고 선을 그으면서도 \"한국은행이 어떤 경로로 이전 정보를 얻었는지는 모르겠지만...",
-    "url": "https://www.kado.net/news/articleView.html?idxno=2092990",
+    "title": "우 지사 \"강원도 전체 유치로 봐야\"",
+    "description": "한국은행 등 이전 대상 기관 노조의 반발에 대해서는 노무현 정부 시절 1차 이전 당시에도 여러 노조가 연합해 지금보다 큰 규모로 시위를 벌였으나, 결과적으로 원주·나주·김천 등 혁신도시가 도움을 받았고 직원들도...",
+    "url": "https://www.kado.net/news/articleView.html?idxno=2093003",
     "publisher": "kado.net",
-    "pub_date": "2026-12-22"
-   },
-   {
-    "title": "[노트북을 열며] 독선의 비용은 복리처럼 불어난다",
-    "description": "한국은행 이전 추진도 그렇다. 4000억원 넘게 들여 청사 공사를 마친 지 겨우 3년이다. 다시 1조원 안팎의 이전 비용이 거론된다. 총재조차 여러 경로로 이전 추진을 확인해야 했다고 한다. 취지가 정당하더라도 숙의의...",
-    "url": "https://www.joongang.co.kr/article/25489600",
-    "publisher": "joongang.co.kr",
     "pub_date": "2026-12-22"
    },
    {
@@ -424,16 +424,16 @@
     "pub_date": "2026-12-22"
    },
    {
-    "title": "[직썰 2026 결산] K조선의 질주, K철강의 고전…미국서 찾는 새 성장축",
-    "description": "양종서 한국수출입은행 해외경제연구소 수석연구원은 \"호르무즈 해협 통항 문제로 카타르산 LNG 공급에 차질이 생기면서 미국에서 아시아로 향하는 LNG 물량이 늘고 있다\"며 \"중동산 LNG보다 미국산 LNG의 운송거리가...",
-    "url": "https://www.ziksir.com/news/articleView.html?idxno=157754",
+    "title": "[직썰 2026 결산] \"긁어도 남는 게 없다\"…수익성 꺾인 카드업계, 생존의...",
+    "description": "한국은행은 지난 7월과 8월, 11월 세 차례에 걸쳐 기준금리를 각각 0.25%p 올려 연 2.50%에서 3.25%로 인상했다. 금융투자협회에 따르면 지난해 말 연 3.370%였던 3년 만기 금융채Ⅱ 무보증 AA+등급 금리는 지난 9월 28일 연 4....",
+    "url": "https://www.ziksir.com/news/articleView.html?idxno=157755",
     "publisher": "ziksir.com",
     "pub_date": "2026-12-22"
    },
    {
-    "title": "[직썰 2026 결산] \"긁어도 남는 게 없다\"…수익성 꺾인 카드업계, 생존의...",
-    "description": "한국은행은 지난 7월과 8월, 11월 세 차례에 걸쳐 기준금리를 각각 0.25%p 올려 연 2.50%에서 3.25%로 인상했다. 금융투자협회에 따르면 지난해 말 연 3.370%였던 3년 만기 금융채Ⅱ 무보증 AA+등급 금리는 지난 9월 28일 연 4....",
-    "url": "https://www.ziksir.com/news/articleView.html?idxno=157755",
+    "title": "[직썰 2026 결산] K조선의 질주, K철강의 고전…미국서 찾는 새 성장축",
+    "description": "양종서 한국수출입은행 해외경제연구소 수석연구원은 \"호르무즈 해협 통항 문제로 카타르산 LNG 공급에 차질이 생기면서 미국에서 아시아로 향하는 LNG 물량이 늘고 있다\"며 \"중동산 LNG보다 미국산 LNG의 운송거리가...",
+    "url": "https://www.ziksir.com/news/articleView.html?idxno=157754",
     "publisher": "ziksir.com",
     "pub_date": "2026-12-22"
    }
@@ -687,17 +687,17 @@
     "pub_date": "2026-12-22"
    },
    {
-    "title": "산타랠리 기대감에 코스피 급등…두산에너빌리티도 상승 탄력",
-    "description": "지난주 후반 뉴욕증시에서 기술주가 강세를 보인 데다, 이달 들어 수출이 반도체 호조에 힘입어 역대 최대를 기록했다는 소식이 더해지며 투자심리가 개선됐다. 코스닥 지수는 1.64% 오른 759.19에 거래를 마쳤다....",
-    "url": "https://www.cbci.co.kr/news/articleView.html?idxno=638141",
-    "publisher": "cbci.co.kr",
-    "pub_date": "2026-12-22"
-   },
-   {
     "title": "[김대호 진단] 희토류 보복 \"정말 무섭다\" ... 러트닉 솔직한 고백",
     "description": "반도체 수출통제가 중국의 기술 발전을 늦추는 데는 수년이 걸리지만, 희토류 공급 차단은 단기간에 미국 공장의 생산 라인을 위협할 수 있다. 시간의 비대칭이 협상력의 비대칭으로 이어지는 것이다. WSJ의 분석은...",
     "url": "https://www.g-enews.com/view.php?ud=202612181553188389906806b77b_1",
     "publisher": "g-enews.com",
+    "pub_date": "2026-12-22"
+   },
+   {
+    "title": "산타랠리 기대감에 코스피 급등…두산에너빌리티도 상승 탄력",
+    "description": "지난주 후반 뉴욕증시에서 기술주가 강세를 보인 데다, 이달 들어 수출이 반도체 호조에 힘입어 역대 최대를 기록했다는 소식이 더해지며 투자심리가 개선됐다. 코스닥 지수는 1.64% 오른 759.19에 거래를 마쳤다....",
+    "url": "https://www.cbci.co.kr/news/articleView.html?idxno=638141",
+    "publisher": "cbci.co.kr",
     "pub_date": "2026-12-22"
    },
    {
@@ -738,16 +738,16 @@
     "pub_date": "2026-12-22"
    },
    {
-    "title": "[단신]하나금융, 대전 서민금융 복합지원센터 개설",
-    "description": "하나금융그룹은 21일 대전 서구에서 금융위원회, 대전시, 서민금융진흥원, 신용회복위원회와 ‘대전 지역 밀착형 복합지원 강화를 위한 업무협약’을 체결하고 대전 서민금융 복합지원센터를 개설했다고 밝혔다....",
-    "url": "https://www.donga.com/news/Economy/article/all/20261221/135241879/2",
+    "title": "신용카드 못 만드는 서민에… ‘월 50만원’ 소액 카드 발급",
+    "description": "금융위원회는 21일 이 같은 내용의 내년 복합지원 업무계획을 밝혔다. 금융위는 2024년부터 서민과 취약계층이 정책 서민금융과 채무조정부터 일자리와 복지까지 한번에 지원받을 수 있도록 금융·고용·복지 복합지원...",
+    "url": "https://www.donga.com/news/Economy/article/all/20261221/135241887/2",
     "publisher": "donga.com",
     "pub_date": "2026-12-22"
    },
    {
-    "title": "신용카드 못 만드는 서민에… ‘월 50만원’ 소액 카드 발급",
-    "description": "금융위원회는 21일 이 같은 내용의 내년 복합지원 업무계획을 밝혔다. 금융위는 2024년부터 서민과 취약계층이 정책 서민금융과 채무조정부터 일자리와 복지까지 한번에 지원받을 수 있도록 금융·고용·복지 복합지원...",
-    "url": "https://www.donga.com/news/Economy/article/all/20261221/135241887/2",
+    "title": "[단신]하나금융, 대전 서민금융 복합지원센터 개설",
+    "description": "하나금융그룹은 21일 대전 서구에서 금융위원회, 대전시, 서민금융진흥원, 신용회복위원회와 ‘대전 지역 밀착형 복합지원 강화를 위한 업무협약’을 체결하고 대전 서민금융 복합지원센터를 개설했다고 밝혔다....",
+    "url": "https://www.donga.com/news/Economy/article/all/20261221/135241879/2",
     "publisher": "donga.com",
     "pub_date": "2026-12-22"
    },
@@ -766,17 +766,17 @@
     "pub_date": "2026-12-22"
    },
    {
-    "title": "\"청년 최고 연 10% 적금·온통대전 2.0 뜬다\"… 대전 둔산동에 '서민금융...",
-    "description": "하나금융그룹은 21일 오전 대전 둔산동에서 금융위원회, 대전광역시, 서민금융진흥원, 신용회복위원회와 '대전 지역 밀착형 복합지원 강화를 위한 업무협약'을 체결하고 '대전 서민금융 복합지원센터' 개소식을...",
-    "url": "https://www.woodkorea.co.kr/news/articleView.html?idxno=93339",
-    "publisher": "woodkorea.co.kr",
-    "pub_date": "2026-12-21"
-   },
-   {
     "title": "[이슈+] 대만, 스테이블코인 준비자산 일부 중앙은행 예치 추진...이자는...",
     "description": "금융위원회가 지난달 24일 내놓은 디지털자산 법안도 은행이 과반 지분을 갖는 컨소시엄으로 발행 주체를 좁히고 준비자산 100% 이상 보유와 이자 지급 금지를 담았다. 다만 중앙은행 예치 의무는 들어가 있지 않다....",
     "url": "http://www.biztribune.co.kr/news/articleView.html?idxno=364847",
     "publisher": "biztribune.co.kr",
+    "pub_date": "2026-12-21"
+   },
+   {
+    "title": "\"청년 최고 연 10% 적금·온통대전 2.0 뜬다\"… 대전 둔산동에 '서민금융...",
+    "description": "하나금융그룹은 21일 오전 대전 둔산동에서 금융위원회, 대전광역시, 서민금융진흥원, 신용회복위원회와 '대전 지역 밀착형 복합지원 강화를 위한 업무협약'을 체결하고 '대전 서민금융 복합지원센터' 개소식을...",
+    "url": "https://www.woodkorea.co.kr/news/articleView.html?idxno=93339",
+    "publisher": "woodkorea.co.kr",
     "pub_date": "2026-12-21"
    },
    {
@@ -1355,13 +1355,6 @@
     "pub_date": "2026-12-22"
    },
    {
-    "title": "코스피 2.72% 상승 5,290…현대차 17.4% 상승·삼성바이오로직스 0.5% 하락",
-    "description": "코스피 시가총액 상위 종목 가운데 삼성전자는 8,100원(4.55%) 오른 18만6,200원, SK하이닉스는 2만2,000원(1.80%) 오른 124만7,000원을 기록했다. 삼성전자우는 9,700원(6.36%) 오른 16만2,200원, SK스퀘어는 2만2,000원(3....",
-    "url": "https://www.cbci.co.kr/news/articleView.html?idxno=638143",
-    "publisher": "cbci.co.kr",
-    "pub_date": "2026-12-22"
-   },
-   {
     "title": "SK하이닉스 해외 무기한 선물 거래 98조원…본주 거래액 맞먹어",
     "description": "사진=연합뉴스-11월 해외 가상자산 거래소 4곳 거래대금 734억달러 -국내 증권시장 SK하이닉스 거래대금의 99% 수준 -삼성전자·현대차 무기한 선물 거래 비중도 확대 해외 가상자산 거래소에서 거래되는 SK하이닉스 무기한...",
     "url": "http://www.kjdaily.com/article.php?aid=1797866668695998276",
@@ -1369,10 +1362,17 @@
     "pub_date": "2026-12-22"
    },
    {
-    "title": "삼성전자 올해 영업이익 70%는 범용 D램…HBM은 7% 전망",
-    "description": "사진=연합뉴스-키움증권, 삼성전자 올해 영업이익 378조원 전망 -범용 D램 영업이익 267조원…HBM의 10배 수준 -SK하이닉스도 HBM 영업이익 비중 8.4%로 하락 전망 -내년 메모리 가격 전망 엇갈려…HBM 실적 안정화 역할...",
-    "url": "http://www.kjdaily.com/article.php?aid=1797866473695977276",
-    "publisher": "kjdaily.com",
+    "title": "코스피 2.72% 상승 5,290…현대차 17.4% 상승·삼성바이오로직스 0.5% 하락",
+    "description": "코스피 시가총액 상위 종목 가운데 삼성전자는 8,100원(4.55%) 오른 18만6,200원, SK하이닉스는 2만2,000원(1.80%) 오른 124만7,000원을 기록했다. 삼성전자우는 9,700원(6.36%) 오른 16만2,200원, SK스퀘어는 2만2,000원(3....",
+    "url": "https://www.cbci.co.kr/news/articleView.html?idxno=638143",
+    "publisher": "cbci.co.kr",
+    "pub_date": "2026-12-22"
+   },
+   {
+    "title": "삼성·SK, 中서 메모리 최대 40% 생산… 美 규제에 촉각",
+    "description": "중국 현지에서 생산시설을 운영 중인 삼성전자와 SK하이닉스 및 국내 장비업계도 영향권에 들 것으로 전망된다. 20일(현지시간) 블룸버그통신 등에 따르면 미국 연방상원은 이날 대(對)중국 반도체 수출통제를 강화하는...",
+    "url": "https://www.kmib.co.kr/article/20261221502593",
+    "publisher": "kmib.co.kr",
     "pub_date": "2026-12-22"
    },
    {
@@ -1383,10 +1383,10 @@
     "pub_date": "2026-12-22"
    },
    {
-    "title": "삼성·SK, 中서 메모리 최대 40% 생산… 美 규제에 촉각",
-    "description": "중국 현지에서 생산시설을 운영 중인 삼성전자와 SK하이닉스 및 국내 장비업계도 영향권에 들 것으로 전망된다. 20일(현지시간) 블룸버그통신 등에 따르면 미국 연방상원은 이날 대(對)중국 반도체 수출통제를 강화하는...",
-    "url": "https://www.kmib.co.kr/article/20261221502593",
-    "publisher": "kmib.co.kr",
+    "title": "삼성전자 올해 영업이익 70%는 범용 D램…HBM은 7% 전망",
+    "description": "사진=연합뉴스-키움증권, 삼성전자 올해 영업이익 378조원 전망 -범용 D램 영업이익 267조원…HBM의 10배 수준 -SK하이닉스도 HBM 영업이익 비중 8.4%로 하락 전망 -내년 메모리 가격 전망 엇갈려…HBM 실적 안정화 역할...",
+    "url": "http://www.kjdaily.com/article.php?aid=1797866473695977276",
+    "publisher": "kjdaily.com",
     "pub_date": "2026-12-22"
    },
    {
@@ -1411,17 +1411,17 @@
     "pub_date": "2026-12-22"
    },
    {
-    "title": "[Biz & Now] 삼성전자 ‘AI TV’ 예고 영상 선보여",
-    "description": "삼성전자는 21일 ‘TV의 다음 시대를 열다’를 주제로 한 ‘더 퍼스트 룩 2027’ 예고 영상을 공개했다. 내년 1월 열리는 ‘소비자 가전쇼(CES) 2027’에서 선보일 차세대 인공지능(AI) TV다. 총 27초 분량의...",
-    "url": "https://www.joongang.co.kr/article/25489585",
-    "publisher": "joongang.co.kr",
-    "pub_date": "2026-12-22"
-   },
-   {
     "title": "남종섭 경기도의장, 삼성전자 평택캠퍼스서 반도체 전력·공업용수 대책...",
     "description": "남종섭 의장과 평택지역 도의원 등이 지난 18일 삼성전자 평택캠퍼스를 방문해 삼성전자 관계자로부터 국내외 반도체산업 동향과 생산시설 운영 현황에 대한 설명을 듣고 있다. 이날 방문에서는 반도체 생산시설 확장에...",
     "url": "http://www.newstown.co.kr/news/articleView.html?idxno=726371",
     "publisher": "newstown.co.kr",
+    "pub_date": "2026-12-22"
+   },
+   {
+    "title": "[Biz & Now] 삼성전자 ‘AI TV’ 예고 영상 선보여",
+    "description": "삼성전자는 21일 ‘TV의 다음 시대를 열다’를 주제로 한 ‘더 퍼스트 룩 2027’ 예고 영상을 공개했다. 내년 1월 열리는 ‘소비자 가전쇼(CES) 2027’에서 선보일 차세대 인공지능(AI) TV다. 총 27초 분량의...",
+    "url": "https://www.joongang.co.kr/article/25489585",
+    "publisher": "joongang.co.kr",
     "pub_date": "2026-12-22"
    },
    {
@@ -1511,17 +1511,17 @@
     "pub_date": "2026-12-22"
    },
    {
-    "title": "삼성전자 올해 영업이익 70%는 범용 D램…HBM은 7% 전망",
-    "description": "사진=연합뉴스-키움증권, 삼성전자 올해 영업이익 378조원 전망 -범용 D램 영업이익 267조원…HBM의 10배 수준 -SK하이닉스도 HBM 영업이익 비중 8.4%로 하락 전망 -내년 메모리 가격 전망 엇갈려…HBM 실적 안정화 역할...",
-    "url": "http://www.kjdaily.com/article.php?aid=1797866473695977276",
-    "publisher": "kjdaily.com",
-    "pub_date": "2026-12-22"
-   },
-   {
     "title": "삼성·SK, 中서 메모리 최대 40% 생산… 美 규제에 촉각",
     "description": "중국 현지에서 생산시설을 운영 중인 삼성전자와 SK하이닉스 및 국내 장비업계도 영향권에 들 것으로 전망된다. 20일(현지시간) 블룸버그통신 등에 따르면 미국 연방상원은 이날 대(對)중국 반도체 수출통제를 강화하는...",
     "url": "https://www.kmib.co.kr/article/20261221502593",
     "publisher": "kmib.co.kr",
+    "pub_date": "2026-12-22"
+   },
+   {
+    "title": "삼성전자 올해 영업이익 70%는 범용 D램…HBM은 7% 전망",
+    "description": "사진=연합뉴스-키움증권, 삼성전자 올해 영업이익 378조원 전망 -범용 D램 영업이익 267조원…HBM의 10배 수준 -SK하이닉스도 HBM 영업이익 비중 8.4%로 하락 전망 -내년 메모리 가격 전망 엇갈려…HBM 실적 안정화 역할...",
+    "url": "http://www.kjdaily.com/article.php?aid=1797866473695977276",
+    "publisher": "kjdaily.com",
     "pub_date": "2026-12-22"
    },
    {
@@ -1546,16 +1546,16 @@
     "pub_date": "2026-12-22"
    },
    {
-    "title": "\"18만전자 회복에 30년? 전혀 동의 못 해\"…반도체 전문가의 근거 2가지",
-    "description": "그는 \"중국 수요는 일부 위축돼도 삼성전자·SK하이닉스를 짓눌렀던 창신메모리가 장비 제재로 증설에 차질을 빚을 것\"이라고 했다. 이어 \"화웨이 칩용 고대역폭메모리(HBM)를 만들면 범용 D램 공급은 줄 수밖에 없다\"며...",
-    "url": "https://www.newsis.com/view/NISX20261221_0003917707",
-    "publisher": "newsis.com",
-    "pub_date": "2026-12-22"
-   },
-   {
     "title": "[증시 프리즘] 연말 '널뛰기 장세' 가를 3대 변수와 체크포인트",
     "description": "반도체 대형주인 삼성전자와 SK하이닉스의 주가 흐름과 더불어 최근 마이크론의 분기 매출 전망치 실망감 이후 매수세가 조선과 자동차 그리고 바이오·로봇·이차전지 등으로 분산되는 양상이 연말까지 이어질지도 관전...",
     "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98403",
+    "publisher": "thefairnews.co.kr",
+    "pub_date": "2026-12-22"
+   },
+   {
+    "title": "[심층분석] 외국인 순매도 완화·코스닥 순환매 점화…수급으로 본 폐장...",
+    "description": "삼성전자와 SK하이닉스 등 대표 반도체 종목들이 지수 하단을 지지하는 가운데 최근 글로벌 반도체 업계의 분기 매출 전망치 실망감 이후 대기 매수세가 여타 주도 업종으로 빠르게 분산되고 있다. 유가증권시장에서는...",
+    "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98404",
     "publisher": "thefairnews.co.kr",
     "pub_date": "2026-12-22"
    },
@@ -1567,9 +1567,9 @@
     "pub_date": "2026-12-22"
    },
    {
-    "title": "[심층분석] 외국인 순매도 완화·코스닥 순환매 점화…수급으로 본 폐장...",
-    "description": "삼성전자와 SK하이닉스 등 대표 반도체 종목들이 지수 하단을 지지하는 가운데 최근 글로벌 반도체 업계의 분기 매출 전망치 실망감 이후 대기 매수세가 여타 주도 업종으로 빠르게 분산되고 있다. 유가증권시장에서는...",
-    "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98404",
+    "title": "[더페어 돋보기] 반도체 투톱 숨 고르기속 '수급 대이동'…주도주 바통...",
+    "description": "국내 증시의 기둥인 삼성전자와 SK하이닉스가 인공지능(AI) 수익성 우려와 외국인 매도세 속에 숨 고르기에 들어가자 시장을 떠받치던 유동성이 반도체 외 유망 업종으로 빠르게 이동하고 있다. 지난 한 주간 외국인이...",
+    "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98405",
     "publisher": "thefairnews.co.kr",
     "pub_date": "2026-12-22"
    }
@@ -1646,17 +1646,17 @@
     "pub_date": "2026-12-22"
    },
    {
-    "title": "[사설]춘천 ‘AI 스마트팜'', 지역 농가 새 도약대 되자면",
-    "description": "대기업 컨소시엄이 막대한 자본력을 앞세워 대규모 스마트팜을 가동할 경우, 계절과 기후의 제약을 받지... 이번에 찾아온 대기업의 투자 제안은 그 꿈을 현실로 앞당길 소중한 계기다. 그러나 진정한 푸드테크의 완성은...",
-    "url": "https://www.kwnews.co.kr/article/20261221501480",
-    "publisher": "kwnews.co.kr",
-    "pub_date": "2026-12-22"
-   },
-   {
     "title": "남종섭 경기도의장, 삼성전자 평택캠퍼스서 반도체 전력·공업용수 대책...",
     "description": "/경기도의회 경기도의회가 반도체 기업의 안정적인 투자와 생산을 뒷받침하는 한편 생산시설 확장 과정에서 지역 주민이 겪는 생활환경 문제를 함께 다루기로 했다. 대규모 반도체 생산시설을 운영하는 데 필요한 산업...",
     "url": "http://www.newstown.co.kr/news/articleView.html?idxno=726371",
     "publisher": "newstown.co.kr",
+    "pub_date": "2026-12-22"
+   },
+   {
+    "title": "[사설]춘천 ‘AI 스마트팜'', 지역 농가 새 도약대 되자면",
+    "description": "대기업 컨소시엄이 막대한 자본력을 앞세워 대규모 스마트팜을 가동할 경우, 계절과 기후의 제약을 받지... 이번에 찾아온 대기업의 투자 제안은 그 꿈을 현실로 앞당길 소중한 계기다. 그러나 진정한 푸드테크의 완성은...",
+    "url": "https://www.kwnews.co.kr/article/20261221501480",
+    "publisher": "kwnews.co.kr",
     "pub_date": "2026-12-22"
    },
    {
@@ -2001,5 +2001,310 @@
    }
   ]
  },
- "dart": []
+ "dart": [
+  {
+   "corp_name": "비트맥스",
+   "corp_cls": "K",
+   "report_nm": "주요사항보고서(유상증자결정)",
+   "rcept_dt": "20261222",
+   "rcept_no": "20261221000398",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000398"
+  },
+  {
+   "corp_name": "앱튼",
+   "corp_cls": "K",
+   "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+   "rcept_dt": "20261222",
+   "rcept_no": "20261221000397",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000397"
+  },
+  {
+   "corp_name": "앱튼",
+   "corp_cls": "K",
+   "report_nm": "주요사항보고서(유상증자결정)",
+   "rcept_dt": "20261222",
+   "rcept_no": "20261221000395",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000395"
+  },
+  {
+   "corp_name": "에이프로젠",
+   "corp_cls": "Y",
+   "report_nm": "[기재정정]주요사항보고서(유상증자결정)(자회사의 주요경영사항)              (제3자배정)",
+   "rcept_dt": "20261221",
+   "rcept_no": "20261221800877",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800877"
+  },
+  {
+   "corp_name": "에이프로젠",
+   "corp_cls": "Y",
+   "report_nm": "주요사항보고서(유상증자결정)(자회사의 주요경영사항)              (제3자배정)",
+   "rcept_dt": "20261221",
+   "rcept_no": "20261221800876",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800876"
+  },
+  {
+   "corp_name": "미래아이앤지",
+   "corp_cls": "Y",
+   "report_nm": "단일판매ㆍ공급계약체결(자율공시)              ",
+   "rcept_dt": "20261221",
+   "rcept_no": "20261221800844",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800844"
+  },
+  {
+   "corp_name": "계룡건설산업",
+   "corp_cls": "Y",
+   "report_nm": "[기재정정]단일판매ㆍ공급계약체결              ",
+   "rcept_dt": "20261221",
+   "rcept_no": "20261221800801",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800801"
+  },
+  {
+   "corp_name": "계룡건설산업",
+   "corp_cls": "Y",
+   "report_nm": "[기재정정]단일판매ㆍ공급계약체결              ",
+   "rcept_dt": "20261221",
+   "rcept_no": "20261221800794",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800794"
+  },
+  {
+   "corp_name": "코오롱",
+   "corp_cls": "Y",
+   "report_nm": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)              ",
+   "rcept_dt": "20261221",
+   "rcept_no": "20261221800792",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800792"
+  },
+  {
+   "corp_name": "까뮤이앤씨",
+   "corp_cls": "Y",
+   "report_nm": "[기재정정]단일판매ㆍ공급계약체결              ",
+   "rcept_dt": "20261221",
+   "rcept_no": "20261221800749",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800749"
+  },
+  {
+   "corp_name": "코오롱글로벌",
+   "corp_cls": "Y",
+   "report_nm": "[기재정정]단일판매ㆍ공급계약체결              ",
+   "rcept_dt": "20261221",
+   "rcept_no": "20261221800721",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800721"
+  },
+  {
+   "corp_name": "GS건설",
+   "corp_cls": "Y",
+   "report_nm": "단일판매ㆍ공급계약체결              ",
+   "rcept_dt": "20261221",
+   "rcept_no": "20261221800703",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800703"
+  },
+  {
+   "corp_name": "SK하이닉스",
+   "corp_cls": "Y",
+   "report_nm": "자기주식취득결과보고서",
+   "rcept_dt": "20261221",
+   "rcept_no": "20261221000336",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000336"
+  },
+  {
+   "corp_name": "삼천리",
+   "corp_cls": "Y",
+   "report_nm": "[기재정정]주요사항보고서(자기주식처분결정)",
+   "rcept_dt": "20261221",
+   "rcept_no": "20261221000327",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000327"
+  },
+  {
+   "corp_name": "샘표",
+   "corp_cls": "Y",
+   "report_nm": "[기재정정]주요사항보고서(회사합병결정)(자회사의 주요경영사항)              ",
+   "rcept_dt": "20261221",
+   "rcept_no": "20261221800633",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800633"
+  },
+  {
+   "corp_name": "샘표",
+   "corp_cls": "Y",
+   "report_nm": "[기재정정]주요사항보고서(회사합병결정)",
+   "rcept_dt": "20261221",
+   "rcept_no": "20261221000285",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000285"
+  },
+  {
+   "corp_name": "샘표식품",
+   "corp_cls": "Y",
+   "report_nm": "[기재정정]주요사항보고서(회사합병결정)",
+   "rcept_dt": "20261221",
+   "rcept_no": "20261221000272",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000272"
+  },
+  {
+   "corp_name": "남광토건",
+   "corp_cls": "Y",
+   "report_nm": "[기재정정]단일판매ㆍ공급계약체결              ",
+   "rcept_dt": "20261221",
+   "rcept_no": "20261221800593",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800593"
+  },
+  {
+   "corp_name": "삼천리",
+   "corp_cls": "Y",
+   "report_nm": "주요사항보고서(자기주식처분결정)",
+   "rcept_dt": "20261221",
+   "rcept_no": "20261221000274",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000274"
+  },
+  {
+   "corp_name": "한화오션",
+   "corp_cls": "Y",
+   "report_nm": "주요사항보고서(자기주식처분결정)",
+   "rcept_dt": "20261221",
+   "rcept_no": "20261221000219",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000219"
+  },
+  {
+   "corp_name": "금호건설",
+   "corp_cls": "Y",
+   "report_nm": "[기재정정]단일판매ㆍ공급계약체결              ",
+   "rcept_dt": "20261221",
+   "rcept_no": "20261221800482",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800482"
+  },
+  {
+   "corp_name": "지엠비코리아",
+   "corp_cls": "Y",
+   "report_nm": "단일판매ㆍ공급계약체결              ",
+   "rcept_dt": "20261221",
+   "rcept_no": "20261221800453",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800453"
+  },
+  {
+   "corp_name": "육일씨엔에쓰",
+   "corp_cls": "K",
+   "report_nm": "[기재정정]최대주주변경을수반하는주식양수도계약체결              ",
+   "rcept_dt": "20261221",
+   "rcept_no": "20261221900868",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900868"
+  },
+  {
+   "corp_name": "비트맥스",
+   "corp_cls": "K",
+   "report_nm": "타법인주식및출자증권취득결정              ",
+   "rcept_dt": "20261221",
+   "rcept_no": "20261221900873",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900873"
+  },
+  {
+   "corp_name": "아티스트컴퍼니",
+   "corp_cls": "K",
+   "report_nm": "[기재정정]주요사항보고서(영업양도결정)",
+   "rcept_dt": "20261221",
+   "rcept_no": "20261221000378",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000378"
+  },
+  {
+   "corp_name": "금양그린파워",
+   "corp_cls": "K",
+   "report_nm": "[기재정정]최대주주변경을수반하는주식담보제공계약체결              ",
+   "rcept_dt": "20261221",
+   "rcept_no": "20261221900829",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900829"
+  },
+  {
+   "corp_name": "엘오티베큠",
+   "corp_cls": "K",
+   "report_nm": "[기재정정]타법인주식및출자증권취득결정              ",
+   "rcept_dt": "20261221",
+   "rcept_no": "20261221900840",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900840"
+  },
+  {
+   "corp_name": "AP시스템",
+   "corp_cls": "K",
+   "report_nm": "[기재정정]타법인주식및출자증권취득결정(자율공시)              ",
+   "rcept_dt": "20261221",
+   "rcept_no": "20261221900828",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900828"
+  },
+  {
+   "corp_name": "덕양에너젠",
+   "corp_cls": "K",
+   "report_nm": "[기재정정]타법인주식및출자증권취득결정(종속회사의주요경영사항)              ",
+   "rcept_dt": "20261221",
+   "rcept_no": "20261221900684",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900684"
+  },
+  {
+   "corp_name": "대성하이텍",
+   "corp_cls": "K",
+   "report_nm": "[기재정정]최대주주변경을수반하는주식담보제공계약체결              ",
+   "rcept_dt": "20261221",
+   "rcept_no": "20261221900742",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900742"
+  },
+  {
+   "corp_name": "젬백스",
+   "corp_cls": "K",
+   "report_nm": "[기재정정]최대주주변경을수반하는주식담보제공계약체결              ",
+   "rcept_dt": "20261221",
+   "rcept_no": "20261221900653",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900653"
+  },
+  {
+   "corp_name": "미코",
+   "corp_cls": "K",
+   "report_nm": "[기재정정]최대주주변경을수반하는주식담보제공계약체결              ",
+   "rcept_dt": "20261221",
+   "rcept_no": "20261221900624",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900624"
+  },
+  {
+   "corp_name": "코어라인소프트",
+   "corp_cls": "K",
+   "report_nm": "주요사항보고서(유상증자결정)",
+   "rcept_dt": "20261221",
+   "rcept_no": "20261221000280",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000280"
+  },
+  {
+   "corp_name": "한울앤제주",
+   "corp_cls": "K",
+   "report_nm": "유상증자결정(종속회사의주요경영사항)              (제3자배정)",
+   "rcept_dt": "20261221",
+   "rcept_no": "20261221900614",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900614"
+  },
+  {
+   "corp_name": "엔젠바이오",
+   "corp_cls": "K",
+   "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+   "rcept_dt": "20261221",
+   "rcept_no": "20261221000255",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000255"
+  },
+  {
+   "corp_name": "씨메스로보틱스",
+   "corp_cls": "K",
+   "report_nm": "[기재정정]주요사항보고서(유상증자결정)",
+   "rcept_dt": "20261221",
+   "rcept_no": "20261221000210",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000210"
+  },
+  {
+   "corp_name": "엔젠바이오",
+   "corp_cls": "K",
+   "report_nm": "[기재정정]타법인주식및출자증권취득결정(자율공시)              ",
+   "rcept_dt": "20261221",
+   "rcept_no": "20261221900536",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900536"
+  },
+  {
+   "corp_name": "아미코젠",
+   "corp_cls": "K",
+   "report_nm": "최대주주변경              ",
+   "rcept_dt": "20261221",
+   "rcept_no": "20261221900464",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900464"
+  }
+ ]
 }
